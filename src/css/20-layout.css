@@ -1,0 +1,53 @@
+.page-hero{position:relative;background:var(--ink);color:var(--paper);padding:clamp(128px,14vh,148px) 0 clamp(48px,6vw,64px);overflow:hidden;isolation:isolate}
+.page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(900px 500px at 80% 20%,rgba(95,182,236,0.10),transparent 60%),radial-gradient(600px 400px at 5% 80%,rgba(95,182,236,0.05),transparent 70%);pointer-events:none;z-index:1}
+.page-hero::after{content:'';position:absolute;top:50%;right:-180px;width:720px;height:720px;background:url('../img/mark-brass.webp') no-repeat center/contain;opacity:0.05;transform:translateY(-50%);pointer-events:none;z-index:1;filter:blur(0.4px)}
+@media (max-width:980px){.page-hero::after{right:-260px;width:520px;height:520px;opacity:0.04}}
+@media (max-width:600px){.page-hero::after{right:-300px;width:400px;height:400px;opacity:0.02}}
+.page-hero > .container{position:relative;z-index:2}
+/* Brand seal - large lockup display */
+@media (max-width:600px){.brand-seal-card{padding:32px 28px}.brand-seal-card img{max-height:160px}}
+/* Decorative section watermark - opt-in via .has-watermark class */
+.has-watermark{position:relative;overflow:hidden}
+.has-watermark::after{content:'';position:absolute;top:50%;left:-200px;width:680px;height:680px;background:url('../img/mark-brass.webp') no-repeat center/contain;opacity:0.035;transform:translateY(-50%) rotate(-8deg);pointer-events:none;z-index:0}
+.has-watermark.right::after{left:auto;right:-200px;transform:translateY(-50%) rotate(8deg)}
+.has-watermark > *{position:relative;z-index:1}
+@media (max-width:600px){.has-watermark::after{width:480px;height:480px;left:-180px;opacity:0.02}
+.has-watermark.right::after{right:-180px}}
+.crumbs{font-family:var(--mono);font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:rgba(235,240,246,0.5);display:flex;gap:12px;align-items:center;margin-bottom:32px}
+.crumbs a:hover{color:var(--brass-l)}
+.crumbs .sep{color:var(--ink-4)}
+.page-hero h1{font-family:var(--display);font-size:clamp(52px,8vw,124px);font-weight:400;line-height:0.96;letter-spacing:-0.034em;margin-bottom:32px;font-variation-settings:'opsz' 144,'SOFT' 30}
+.page-hero h1 em,.page-hero h1 .serif-em{font-style:italic;font-weight:300;color:var(--brass);letter-spacing:-0.038em}
+.page-hero h1 em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;letter-spacing:-0.04em;color:var(--brass);font-size:1.04em}
+.page-hero .lead{color:rgba(235,240,246,0.78);font-size:clamp(17px,1.4vw,22px);max-width:56ch}
+.section{padding:clamp(48px,5.5vw,80px) 0;position:relative}
+.section.dark{background:var(--ink);color:var(--paper)}
+.section.bone{background:var(--paper-2)}
+.section + .section{padding-top:clamp(36px,4vw,64px)}
+.section-head{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,3.2vw,44px);align-items:end;margin-bottom:clamp(28px,3.5vw,48px)}
+.section-head:has(> div:only-child){grid-template-columns:1fr;gap:0}
+@media (max-width:760px){.section-head{grid-template-columns:1fr}}
+.section-head h2{font-family:var(--display);font-size:clamp(40px,5vw,82px);font-weight:400;line-height:1;letter-spacing:-0.028em;margin-top:18px;font-variation-settings:'opsz' 144,'SOFT' 30}
+@media (max-width:480px){.section-head h2{font-size:clamp(32px,6vw,40px)}}
+.section-head h2 em,.section-head h2 .serif-em{font-style:italic;font-weight:300;letter-spacing:-0.032em}
+.section-head h2 em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;letter-spacing:-0.04em;color:var(--brass-d)}
+.dark .section-head h2 em{color:var(--brass)}
+.cta-section{background:var(--ink);color:var(--paper);padding:clamp(48px,5.5vw,72px) 0;position:relative;overflow:hidden}
+.cta-section::before{content:'';position:absolute;inset:0;background:radial-gradient(800px 600px at 50% 50%,rgba(95,182,236,0.16),transparent 60%)}
+.cta-inner{position:relative;z-index:1;max-width:var(--max-narrow);margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter);text-align:center}
+.cta-eb{font-family:var(--mono);font-size:11px;letter-spacing:0.32em;text-transform:uppercase;color:var(--brass);margin-bottom:24px;display:inline-block;font-feature-settings:"kern"}
+.cta-h{font-family:var(--display);font-size:clamp(38px,4.6vw,72px);font-weight:400;line-height:1.06;letter-spacing:-0.024em;margin-bottom:28px;font-variation-settings:'opsz' 144,'SOFT' 30}
+.cta-h em{font-style:italic;font-weight:300;color:var(--brass-l)}
+.cta-h em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;letter-spacing:-0.04em;color:var(--brass)}
+.cta-phone{display:block;font-family:var(--body);font-size:clamp(34px,4.2vw,52px);font-weight:700;letter-spacing:-0.018em;color:var(--brass);margin:32px 0 22px;transition:color 0.3s;font-variant-numeric:tabular-nums;font-feature-settings:"tnum","kern"}
+.cta-phone:hover{color:var(--brass-l)}
+.cta-foot{font-family:var(--mono);font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(235,240,246,0.5);display:flex;justify-content:center;align-items:center;gap:16px}
+.cta-foot::before,.cta-foot::after{content:'';width:60px;height:1px;background:rgba(255,255,255,0.18)}
+.btn-primary{display:inline-flex;align-items:center;gap:12px;padding:16px 16px 16px 26px;background:var(--brass);color:var(--ink);font-size:14px;font-weight:600;border-radius:100px;transition:background 0.3s,transform 0.3s var(--ease)}
+.btn-primary::after{content:'→';display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--brass);font-weight:700;transition:transform 0.3s var(--ease)}
+.btn-primary:hover{background:var(--brass-l);transform:translateY(-1px)}
+.btn-primary:hover::after{transform:translateX(2px) rotate(-8deg)}
+.btn-quiet{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--ink);padding:8px 0;border-bottom:1px solid rgba(15,29,51,0.25);transition:border-color 0.3s,color 0.3s}
+.btn-quiet:hover{border-color:var(--brass-d);color:var(--brass-d)}
+.dark .btn-quiet{color:var(--paper);border-bottom-color:rgba(255,255,255,0.25)}
+.dark .btn-quiet:hover{border-color:var(--brass);color:var(--brass-l)}

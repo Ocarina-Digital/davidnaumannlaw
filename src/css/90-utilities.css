@@ -1,0 +1,17 @@
+/* === Safety nets — added in click-bug fix === */
+/* Hide draft case-study tiles entirely until David flips the class. */
+.case-study-pending{display:none !important}
+
+/* Fallback for .reveal — if main.js fails or IntersectionObserver never fires,
+   the elements still appear after 500ms so users can read and click content.
+   pointer-events:auto is forced so clicks land even during the fade-in window. */
+/* Keep .reveal elements clickable even at opacity:0 (defense against any
+ * pointer-events misalignment); rely on main.js's IntersectionObserver to add
+ * .in for the natural fade-up transition. No animation override here — the
+ * transition on .reveal handles the visual reveal smoothly.
+ */
+.reveal{pointer-events:auto}
+.reveal.in{animation:none}
+.gloss-related-list{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,24px);margin-top:32px}
+@media (max-width:880px){.gloss-related-list{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.gloss-related-list{grid-template-columns:1fr}}

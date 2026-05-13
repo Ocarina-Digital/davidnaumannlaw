@@ -1,0 +1,1127 @@
+[
+  {
+    "term": "Acquittal",
+    "cats": "criminal",
+    "def": "A formal verdict of \"not guilty\" returned by a judge or jury, ending the prosecution on the charges in question. An acquittal is final — the defendant cannot be retried for the same offense."
+  },
+  {
+    "term": "Adjuster",
+    "cats": "injury",
+    "def": "An insurance company employee who investigates claims, assesses damages, and negotiates settlement values. Their job is to close claims for as little as possible."
+  },
+  {
+    "term": "Administrative License Hearing",
+    "cats": "dwi",
+    "def": "The Missouri Department of Revenue hearing that determines whether your license is suspended after a DWI arrest. Must be requested within fifteen days of arrest. Separate from the criminal case — and often winnable on procedural grounds."
+  },
+  {
+    "term": "Admissibility",
+    "cats": "general criminal",
+    "def": "Whether a piece of evidence may be considered by the jury under the rules of evidence. Inadmissible evidence is excluded by the judge."
+  },
+  {
+    "term": "Affidavit",
+    "cats": "general",
+    "def": "A written statement of facts made under oath and signed before a notary or other authorized officer."
+  },
+  {
+    "term": "Aggravated Offense",
+    "cats": "criminal dwi",
+    "def": "A heightened version of a charge — for example, aggravated assault or aggravated DWI — that carries enhanced penalties because of specific circumstances."
+  },
+  {
+    "term": "Alibi",
+    "cats": "criminal",
+    "def": "A defense asserting the accused was somewhere else when the crime occurred. Missouri requires written notice to the prosecution before trial."
+  },
+  {
+    "term": "Appeal",
+    "cats": "general criminal",
+    "def": "A request asking a higher court to review a lower court's decision for legal error. Appeals do not retry the case; they review the record for mistakes."
+  },
+  {
+    "term": "Apportionment of Liability",
+    "cats": "injury",
+    "def": "The process of dividing fault — and therefore damages — among multiple defendants. Missouri allows recovery from any defendant under joint and several liability when fault exceeds 51%."
+  },
+  {
+    "term": "Arrest Warrant",
+    "cats": "criminal",
+    "def": "A judge-signed order authorizing law enforcement to take a specific person into custody. Issued upon a sworn showing of probable cause."
+  },
+  {
+    "term": "At-Fault Driver",
+    "cats": "injury",
+    "def": "The driver primarily responsible for causing a collision. Missouri's pure comparative fault rule means even drivers with substantial fault may still recover a reduced amount."
+  },
+  {
+    "term": "BAC (Blood Alcohol Concentration)",
+    "cats": "dwi",
+    "def": "The percentage of alcohol in a person's bloodstream. Missouri's legal limit is 0.08% (0.04% for commercial drivers, 0.02% for drivers under twenty-one)."
+  },
+  {
+    "term": "Back Injury",
+    "cats": "injury workcomp",
+    "def": "A spinal or muscular injury, often involving the lumbar (lower back) region. Common in rear-end collisions and lifting injuries — high-value because of the connection to lost work and surgical care."
+  },
+  {
+    "term": "Bail",
+    "cats": "criminal",
+    "def": "Money or property posted to secure a defendant's release from custody and to ensure their return for future court dates."
+  },
+  {
+    "term": "Battery",
+    "cats": "criminal injury",
+    "def": "The unlawful, intentional touching of another person. In Missouri it is typically charged as assault; civil claims for battery are part of personal-injury practice."
+  },
+  {
+    "term": "Bench Trial",
+    "cats": "criminal general",
+    "def": "A trial decided by a judge alone, without a jury. Defendants may waive a jury in writing."
+  },
+  {
+    "term": "Bench Warrant",
+    "cats": "criminal traffic",
+    "def": "An order issued by a judge directing law enforcement to arrest a person, most commonly because they failed to appear for a scheduled court date."
+  },
+  {
+    "term": "Bicycle Accident",
+    "cats": "injury",
+    "def": "An injury claim brought when a cyclist is struck by a vehicle. Cyclists struck by cars frequently suffer head, spinal, and orthopedic injuries — claimable under the at-fault driver's auto policy and the cyclist's own UM/UIM coverage."
+  },
+  {
+    "term": "Bodily Injury",
+    "cats": "injury",
+    "def": "Physical harm to a person — bruises, fractures, internal injuries, brain or spinal damage. The basis of the bulk of compensatory damages in injury claims."
+  },
+  {
+    "term": "Bodily Injury Liability Coverage",
+    "cats": "injury",
+    "def": "The portion of an auto policy that pays for injuries to other people the insured driver causes. Missouri requires minimum limits of $25,000 per person / $50,000 per accident — almost always insufficient for serious injuries."
+  },
+  {
+    "term": "Bond",
+    "cats": "criminal",
+    "def": "Money or property pledged to secure a defendant's release from custody pending trial. Often used interchangeably with bail in everyday speech."
+  },
+  {
+    "term": "Brain Damage",
+    "cats": "injury",
+    "def": "Physical damage to brain tissue from an external blow, jolt, or oxygen deprivation. Ranges from concussion (mild TBI) to severe diffuse axonal injury. One of the highest-value claim categories."
+  },
+  {
+    "term": "Burglary",
+    "cats": "criminal",
+    "def": "Unlawfully entering a building with intent to commit a crime inside. Missouri grades it from first-degree (occupied dwelling) to second-degree (unoccupied)."
+  },
+  {
+    "term": "Capital Punishment",
+    "cats": "criminal",
+    "def": "The death penalty. Missouri retains it for certain first-degree murders."
+  },
+  {
+    "term": "Catastrophic Injury",
+    "cats": "injury",
+    "def": "An injury that permanently and severely affects daily life — paralysis, traumatic brain injury, severe burns, amputation, blindness. These cases require expert medical economic proof and command the highest valuations."
+  },
+  {
+    "term": "Chain of Custody",
+    "cats": "criminal dwi",
+    "def": "The documented sequence of who handled a piece of evidence, when, and where. A break in the chain — particularly with blood-draw or breath-test samples — is grounds to suppress."
+  },
+  {
+    "term": "Class Action",
+    "cats": "general injury",
+    "def": "A civil lawsuit in which one or more plaintiffs sue on behalf of a larger group of similarly-situated people. Used in defective-product and mass-tort injury cases."
+  },
+  {
+    "term": "Collateral Source Rule",
+    "cats": "injury",
+    "def": "The Missouri rule that compensation a plaintiff receives from independent sources (their own health insurance, sick pay) cannot be deducted from the at-fault party's liability. The wrongdoer pays the full damages regardless of what the plaintiff's own insurance has already paid."
+  },
+  {
+    "term": "Community Property",
+    "cats": "estate",
+    "def": "Marital property regime in nine U.S. states (not Missouri) under which most assets acquired during marriage are owned equally."
+  },
+  {
+    "term": "Comparative Fault",
+    "cats": "injury",
+    "def": "The rule by which an injured party's recovery is reduced in proportion to their own share of responsibility. Missouri uses pure comparative fault &mdash; recovery is never barred entirely, only reduced by the plaintiff's percentage of fault."
+  },
+  {
+    "term": "Comparative Negligence",
+    "cats": "injury",
+    "def": "A rule reducing a plaintiff's recovery by their percentage of fault. Missouri applies pure comparative negligence &mdash; even a plaintiff 90% at fault still recovers 10% of damages."
+  },
+  {
+    "term": "Concussion",
+    "cats": "injury",
+    "def": "A traumatic brain injury caused by a blow or jolt to the head, common in car-accident and workplace cases. Symptoms (headaches, fog, nausea) can persist for weeks or months."
+  },
+  {
+    "term": "Confession",
+    "cats": "criminal",
+    "def": "A defendant's admission of guilt, oral or written. Subject to suppression if obtained without Miranda warnings or in violation of the right to counsel."
+  },
+  {
+    "term": "Conspiracy",
+    "cats": "criminal",
+    "def": "An agreement between two or more people to commit a crime, plus an overt act in furtherance of it. Charged separately from the underlying offense."
+  },
+  {
+    "term": "Construction Accident",
+    "cats": "injury workcomp",
+    "def": "An on-the-job or third-party injury at a construction site — falls, scaffolding collapse, electrocution, struck-by injuries. Often produces both a workers' compensation claim and a third-party negligence claim against an outside contractor or property owner."
+  },
+  {
+    "term": "Contingency Fee",
+    "cats": "injury workcomp",
+    "def": "An attorney fee structure in which the lawyer is paid a percentage of the recovery, only if the case wins. If there is no recovery, the client owes no attorney fee."
+  },
+  {
+    "term": "Continuance",
+    "cats": "general",
+    "def": "A court-ordered postponement of a hearing or trial. Granted for good cause — illness, scheduling conflict, or to allow more time to prepare."
+  },
+  {
+    "term": "Contributory Negligence",
+    "cats": "injury",
+    "def": "A historical rule barring recovery if the plaintiff bore any fault. Replaced in Missouri in 1983 by pure comparative fault."
+  },
+  {
+    "term": "Conviction",
+    "cats": "criminal",
+    "def": "A formal finding of guilt entered by a court, either after trial or following a guilty plea."
+  },
+  {
+    "term": "Crash Reconstruction",
+    "cats": "injury",
+    "def": "Forensic analysis of vehicle damage, skid marks, road geometry, and physics to determine what happened in a collision. We retain reconstructionists in disputed-liability cases."
+  },
+  {
+    "term": "Cross-Examination",
+    "cats": "general",
+    "def": "The questioning of an opposing party's witness by the lawyer who did not call them. Subject to leading-question and relevance rules."
+  },
+  {
+    "term": "Daubert Standard",
+    "cats": "injury general",
+    "def": "The federal evidentiary standard for admitting expert testimony — requires the expert's methods to be scientifically valid and reliably applied. Missouri courts apply a similar standard under RSMo § 490.065."
+  },
+  {
+    "term": "Defective Product",
+    "cats": "injury",
+    "def": "A product that is unreasonably dangerous due to design defect, manufacturing defect, or failure to warn. The seller, manufacturer, and designer can all be liable."
+  },
+  {
+    "term": "Demand Letter",
+    "cats": "injury",
+    "def": "A written settlement demand sent to an insurance company laying out the facts, the injuries, the losses, and the dollar amount required to resolve the claim."
+  },
+  {
+    "term": "Direct Examination",
+    "cats": "general",
+    "def": "The first questioning of a witness by the lawyer who called them. Leading questions are generally not allowed."
+  },
+  {
+    "term": "Disability Rating",
+    "cats": "injury workcomp",
+    "def": "A percentage assigned by a physician indicating permanent loss of function in a body part or the body as a whole. Used to calculate workers' compensation permanent partial disability awards."
+  },
+  {
+    "term": "Disfigurement",
+    "cats": "injury",
+    "def": "Permanent visible scarring or physical change resulting from injury. A separate category of recoverable damages, particularly significant for injuries to the face, hands, or other visible areas."
+  },
+  {
+    "term": "Dismissal With Prejudice",
+    "cats": "general",
+    "def": "A final dismissal that bars the prosecution or plaintiff from refiling the same claim. Contrast: dismissal without prejudice, which leaves the door open."
+  },
+  {
+    "term": "Distracted Driving",
+    "cats": "injury",
+    "def": "Operating a vehicle while attention is diverted by texting, phone use, eating, GPS, or other tasks. Missouri's Siddens Bening Hands Free Law (RSMo § 304.820), effective August 2023, prohibits handheld phone use while driving for all drivers."
+  },
+  {
+    "term": "Double Jeopardy",
+    "cats": "criminal",
+    "def": "The Fifth Amendment protection against being prosecuted twice for the same offense after acquittal or conviction."
+  },
+  {
+    "term": "Dram Shop",
+    "cats": "injury dwi",
+    "def": "A liability theory holding bars and restaurants accountable for serving visibly intoxicated patrons who later cause injury or death."
+  },
+  {
+    "term": "Drug Possession",
+    "cats": "criminal",
+    "def": "The criminal offense of holding a controlled substance. In Missouri, penalties depend on the schedule of the drug and the amount possessed."
+  },
+  {
+    "term": "Drunk Driving Accident",
+    "cats": "injury",
+    "def": "A crash caused by an alcohol- or drug-impaired driver. Missouri's dram-shop law (§ 537.053) may also create liability for establishments that served visibly intoxicated patrons."
+  },
+  {
+    "term": "Due Process",
+    "cats": "general criminal",
+    "def": "The Fifth and Fourteenth Amendment guarantee of fair procedure before the government deprives a person of life, liberty, or property."
+  },
+  {
+    "term": "Durable Power of Attorney",
+    "cats": "estate",
+    "def": "A power of attorney that remains effective if the principal becomes incapacitated. Standard component of every Missouri estate plan."
+  },
+  {
+    "term": "Duty of Care",
+    "cats": "injury",
+    "def": "The legal obligation to act with the caution a reasonable person would use under similar circumstances. Breach of duty is the first element of any negligence claim."
+  },
+  {
+    "term": "Duty to Mitigate",
+    "cats": "injury",
+    "def": "The plaintiff's legal obligation to take reasonable steps to minimize damages — including following medical advice, attending physical therapy, and returning to suitable work when able. Failure to mitigate can reduce recovery."
+  },
+  {
+    "term": "DWI / DUI",
+    "cats": "dwi",
+    "def": "Driving While Intoxicated &mdash; Missouri's term for operating a motor vehicle while impaired by alcohol or drugs (some other states call this DUI)."
+  },
+  {
+    "term": "Economic Damages",
+    "cats": "injury",
+    "def": "Damages with measurable dollar value: past and future medical expenses, lost wages, lost earning capacity, property damage, and out-of-pocket costs. Distinct from non-economic damages."
+  },
+  {
+    "term": "Eggshell Skull Rule",
+    "cats": "injury",
+    "def": "The doctrine that a wrongdoer takes the plaintiff as found — including pre-existing fragile health. A defendant who aggravates a plaintiff's pre-existing condition is liable for the full extent of the aggravation, even if a non-fragile person would not have been hurt as severely."
+  },
+  {
+    "term": "Emergency Doctrine",
+    "cats": "injury",
+    "def": "A rule excusing imperfect decisions made in the face of sudden, unexpected danger not of the defendant's own making. Defendants invoke it to argue ordinary negligence standards should not apply."
+  },
+  {
+    "term": "Emotional Distress",
+    "cats": "injury",
+    "def": "Psychological harm — anxiety, depression, PTSD, sleep disturbance — recoverable as part of non-economic damages when caused by a physical injury or, in limited circumstances, by witnessing harm to a close family member."
+  },
+  {
+    "term": "Entrapment",
+    "cats": "criminal",
+    "def": "A defense asserting the government induced a person to commit a crime they would not otherwise have committed. The defendant must show inducement plus lack of predisposition."
+  },
+  {
+    "term": "Expert Witness",
+    "cats": "general injury",
+    "def": "A witness qualified by training, experience, or education to give opinion testimony in a specialized field — accident reconstruction, medicine, vocational rehabilitation."
+  },
+  {
+    "term": "Expungement",
+    "cats": "expungement",
+    "def": "A court-ordered process that removes or seals certain criminal records from public view."
+  },
+  {
+    "term": "Eyewitness",
+    "cats": "criminal",
+    "def": "A person who personally observed an event and can testify to it. Eyewitness testimony is notoriously unreliable; modern criminal defense often challenges it with expert testimony on memory."
+  },
+  {
+    "term": "Federal Court",
+    "cats": "general",
+    "def": "Courts of the United States, separate from state courts, with jurisdiction over federal offenses, federal civil-rights claims, and certain diversity cases."
+  },
+  {
+    "term": "Felony",
+    "cats": "criminal",
+    "def": "A serious crime, typically punishable by imprisonment for more than one year. Missouri classifies felonies from Class A through Class E."
+  },
+  {
+    "term": "Field Sobriety Test",
+    "cats": "dwi",
+    "def": "Standardized roadside tests — walk-and-turn, one-leg stand, horizontal gaze nystagmus — used to gauge impairment. The tests are notoriously imperfect and frequently challenged in court."
+  },
+  {
+    "term": "Foreseeability",
+    "cats": "injury",
+    "def": "The legal test for whether harm was a reasonable consequence of the defendant's conduct. A defendant is liable only for the kinds of harm a reasonable person would have anticipated."
+  },
+  {
+    "term": "Forgery",
+    "cats": "criminal",
+    "def": "Falsely making, altering, or completing a written instrument with intent to defraud. Charged as a Class D or E felony in Missouri depending on the instrument."
+  },
+  {
+    "term": "Fraud",
+    "cats": "criminal",
+    "def": "An intentional deception made for personal gain or to damage another. Can be civil (recovering damages) or criminal (charges include identity theft, wire fraud, insurance fraud)."
+  },
+  {
+    "term": "General Damages",
+    "cats": "injury",
+    "def": "Damages that compensate for pain, suffering, mental anguish, loss of enjoyment of life, and other non-monetary harms. Synonymous with non-economic damages."
+  },
+  {
+    "term": "Gross Negligence",
+    "cats": "injury",
+    "def": "An extreme departure from ordinary care, showing reckless disregard for the safety of others. May support an award of punitive damages."
+  },
+  {
+    "term": "Guilty Plea",
+    "cats": "criminal",
+    "def": "A defendant's formal admission to the charges, typically entered as part of a negotiated agreement with the prosecutor."
+  },
+  {
+    "term": "Habeas Corpus",
+    "cats": "criminal",
+    "def": "A petition challenging the lawfulness of a person's detention. Used in Missouri primarily for post-conviction relief."
+  },
+  {
+    "term": "Harassment",
+    "cats": "criminal",
+    "def": "Repeated unwanted contact intended to alarm or distress. In Missouri, it can be charged criminally under § 565.090 or pursued civilly through an order of protection."
+  },
+  {
+    "term": "Healthcare Directive",
+    "cats": "estate",
+    "def": "A document directing medical care if you become incapacitated. Includes living wills and durable powers of attorney for healthcare."
+  },
+  {
+    "term": "Hedonic Damages",
+    "cats": "injury",
+    "def": "Compensation for the loss of enjoyment of life — the inability to participate in activities, hobbies, or relationships the plaintiff previously enjoyed. Missouri allows hedonic damages as a component of pain and suffering."
+  },
+  {
+    "term": "Heir",
+    "cats": "estate",
+    "def": "A person legally entitled to receive a share of a deceased person's estate, by will or by intestate succession."
+  },
+  {
+    "term": "Herniated Disc",
+    "cats": "injury workcomp",
+    "def": "An injury to the spinal disc in which the inner gel material protrudes through the outer ring, often pinching nerves and causing radiating pain. Common in rear-end collisions and lifting injuries; treatment ranges from physical therapy to fusion surgery."
+  },
+  {
+    "term": "Hit and Run",
+    "cats": "criminal traffic",
+    "def": "Leaving the scene of an accident without stopping to provide identification or render aid. Charged as a misdemeanor or felony depending on injury severity."
+  },
+  {
+    "term": "Homicide",
+    "cats": "criminal",
+    "def": "The killing of one human being by another. Includes murder (first and second degree), voluntary and involuntary manslaughter, and excusable homicide."
+  },
+  {
+    "term": "Hospital Lien",
+    "cats": "injury",
+    "def": "A statutory claim a hospital files against an injury settlement to recover unpaid medical bills. Missouri's hospital lien statute (RSMo § 430.230) requires the hospital to perfect the lien through specific notice procedures."
+  },
+  {
+    "term": "Hung Jury",
+    "cats": "criminal",
+    "def": "A jury that cannot reach a unanimous verdict. Results in a mistrial; the prosecution may retry the case."
+  },
+  {
+    "term": "Immunity",
+    "cats": "criminal",
+    "def": "A grant from the prosecution that protects a witness's testimony from being used against them. Includes use immunity (limited) and transactional immunity (broader)."
+  },
+  {
+    "term": "Impairment Rating",
+    "cats": "injury workcomp",
+    "def": "A medical evaluation expressed as a percentage that quantifies permanent loss of function. Workers' comp uses these ratings to calculate permanent partial disability awards."
+  },
+  {
+    "term": "Implied Consent",
+    "cats": "dwi",
+    "def": "Missouri's rule that anyone driving on state roads has consented to a breath, blood, or urine test if lawfully arrested for DWI. Refusing triggers an automatic one-year license revocation."
+  },
+  {
+    "term": "Inadmissible Evidence",
+    "cats": "general criminal",
+    "def": "Evidence excluded from trial under the rules of evidence — typically hearsay, evidence obtained in violation of constitutional rights, or unreliable expert testimony."
+  },
+  {
+    "term": "Independent Contractor",
+    "cats": "injury workcomp",
+    "def": "A worker who controls their own methods of work and is generally not covered by the hiring entity's workers' compensation. Misclassification of employees as independent contractors is a common workers' comp dispute."
+  },
+  {
+    "term": "Independent Medical Examination (IME)",
+    "cats": "workcomp injury",
+    "def": "A medical evaluation by a doctor selected by the insurance carrier or employer, used to assess injury extent, treatment necessity, and disability rating."
+  },
+  {
+    "term": "Insurance Adjuster",
+    "cats": "injury",
+    "def": "The carrier's representative who investigates a claim, evaluates damages, and negotiates settlement. They work for the insurance company — not for you."
+  },
+  {
+    "term": "Insurance Bad Faith",
+    "cats": "injury",
+    "def": "An insurer's unreasonable refusal to pay or settle a valid claim. Missouri recognizes both first-party (your own insurer) and third-party (another driver's insurer) bad-faith claims."
+  },
+  {
+    "term": "Insurance Defense",
+    "cats": "injury",
+    "def": "Lawyers retained by an insurance carrier to defend the policyholder against an injury claim. Their loyalty in practice runs to the carrier paying the bills, which can create real conflicts."
+  },
+  {
+    "term": "Interrogatories",
+    "cats": "general",
+    "def": "Written questions one party sends another during discovery. Answers are signed under oath and can be used at trial."
+  },
+  {
+    "term": "Intervening Cause",
+    "cats": "injury",
+    "def": "A new, independent event that occurs after the defendant's negligence and contributes to the harm. A foreseeable intervening cause does not break the chain of causation; an unforeseeable one can."
+  },
+  {
+    "term": "Joint and Several Liability",
+    "cats": "injury",
+    "def": "A rule allowing an injured party to collect the full judgment from any one of multiple at-fault defendants, who must then sort out contribution among themselves."
+  },
+  {
+    "term": "Joint Tortfeasors",
+    "cats": "injury",
+    "def": "Two or more defendants whose combined negligence caused the plaintiff's injury. Missouri allows recovery from any one of them under joint and several liability when their fault exceeds 51%."
+  },
+  {
+    "term": "Jury Selection",
+    "cats": "general criminal",
+    "def": "The voir dire process of choosing the jury. Each side may strike jurors for cause (bias) or peremptorily (no reason required, subject to constitutional limits)."
+  },
+  {
+    "term": "Juvenile Court",
+    "cats": "criminal",
+    "def": "The Missouri family court division that handles cases involving minors. Records are confidential; outcomes focus on rehabilitation rather than punishment."
+  },
+  {
+    "term": "Juvenile Offense",
+    "cats": "criminal",
+    "def": "A criminal offense committed by a person under eighteen, generally heard in family court rather than adult criminal court. Records are typically confidential."
+  },
+  {
+    "term": "Larceny",
+    "cats": "criminal",
+    "def": "Common-law theft — taking and carrying away another's property with intent to permanently deprive. Missouri uses the term 'stealing' in statute (RSMo § 570.030)."
+  },
+  {
+    "term": "Last Clear Chance",
+    "cats": "injury",
+    "def": "A doctrine permitting recovery despite the plaintiff's contributory negligence if the defendant had a final opportunity to avoid the harm. Largely subsumed by Missouri's pure comparative fault rule but still relevant in narrow circumstances."
+  },
+  {
+    "term": "Letter of Protection",
+    "cats": "injury",
+    "def": "A written agreement from a personal injury attorney to a medical provider promising payment from the eventual settlement. Lets injured clients receive treatment they could not otherwise afford while the case is pending."
+  },
+  {
+    "term": "Liability",
+    "cats": "injury workcomp general",
+    "def": "Legal responsibility for one's actions or failures to act. In civil cases, a finding of liability obligates the responsible party to pay damages."
+  },
+  {
+    "term": "Liability Insurance",
+    "cats": "injury",
+    "def": "Insurance that covers the policyholder's legal responsibility for injury or damage caused to others. The coverage available is the practical ceiling on most injury recoveries."
+  },
+  {
+    "term": "Lien",
+    "cats": "injury workcomp general",
+    "def": "A legal claim against property or a settlement to secure payment of a debt — common from medical providers, hospitals, Medicare, and Medicaid in injury cases."
+  },
+  {
+    "term": "Limited Driving Privilege",
+    "cats": "dwi traffic",
+    "def": "A court-granted right to drive for narrowly defined purposes during a Missouri license suspension. Often requires SR-22 insurance."
+  },
+  {
+    "term": "Litigation",
+    "cats": "general",
+    "def": "The process of resolving a dispute through the court system."
+  },
+  {
+    "term": "Living Will",
+    "cats": "estate",
+    "def": "A written declaration of your wishes about life-prolonging medical procedures if you become terminally ill or permanently unconscious. A subset of the broader healthcare directive."
+  },
+  {
+    "term": "Loss of Consortium",
+    "cats": "injury",
+    "def": "A claim by a spouse or family member for the loss of companionship, affection, society, and services caused by the injured person's harm."
+  },
+  {
+    "term": "Loss of Earning Capacity",
+    "cats": "injury",
+    "def": "The reduction in a person's ability to earn income going forward as a result of injury. Distinct from past lost wages — calculated by economists projecting the difference between pre- and post-injury earning paths."
+  },
+  {
+    "term": "Magistrate",
+    "cats": "general",
+    "def": "A judicial officer with limited jurisdiction — typically presiding over preliminary hearings, search-warrant applications, and minor matters."
+  },
+  {
+    "term": "Manslaughter",
+    "cats": "criminal",
+    "def": "Causing the death of another without the malice required for murder. Missouri recognizes voluntary, involuntary, and second-degree manslaughter."
+  },
+  {
+    "term": "Maximum Medical Improvement (MMI)",
+    "cats": "workcomp",
+    "def": "The point at which an injured worker's condition has stabilized and is not expected to improve further. MMI marks when permanent disability is evaluated."
+  },
+  {
+    "term": "Med-Pay (Medical Payments Coverage)",
+    "cats": "injury",
+    "def": "An optional auto-insurance coverage that pays the policyholder's and passengers' medical bills regardless of fault, typically up to $1,000 to $25,000. Stacks with health insurance and the at-fault driver's liability coverage."
+  },
+  {
+    "term": "Medical Malpractice",
+    "cats": "injury",
+    "def": "A healthcare provider's failure to meet the accepted standard of care, causing patient injury. Missouri requires an affidavit of merit from a qualified expert before suit."
+  },
+  {
+    "term": "Miranda Rights",
+    "cats": "criminal",
+    "def": "The constitutional warnings — right to remain silent, right to counsel, anything you say can be used against you — that police must give before custodial interrogation."
+  },
+  {
+    "term": "Misdemeanor",
+    "cats": "criminal dwi traffic",
+    "def": "A criminal offense less serious than a felony. Missouri misdemeanors are punishable by up to one year in jail."
+  },
+  {
+    "term": "Mistrial",
+    "cats": "criminal",
+    "def": "A trial terminated before verdict due to a procedural error, juror misconduct, or hung jury. The prosecution generally may retry."
+  },
+  {
+    "term": "Modified Comparative Fault",
+    "cats": "injury",
+    "def": "A liability rule used in many states (but not Missouri) that bars a plaintiff from recovery if they are more than 50% at fault. Plaintiffs at or below the threshold recover, reduced by their percentage of fault. Missouri uses pure comparative fault instead."
+  },
+  {
+    "term": "Money Laundering",
+    "cats": "criminal",
+    "def": "Concealing the source or use of proceeds from criminal activity. Charged federally under 18 U.S.C. § 1956 and at the Missouri state level."
+  },
+  {
+    "term": "Motion to Suppress",
+    "cats": "criminal dwi",
+    "def": "A pretrial request asking the court to exclude evidence obtained in violation of the defendant's constitutional rights."
+  },
+  {
+    "term": "Motorcycle Accident",
+    "cats": "injury",
+    "def": "A collision involving a motorcycle. Riders frequently suffer catastrophic injuries because of limited protection. Insurance carriers and juries often carry implicit bias against riders, which experienced counsel must counter."
+  },
+  {
+    "term": "Negligence",
+    "cats": "injury",
+    "def": "The failure to exercise the care that a reasonably prudent person would use under similar circumstances. Foundation of most personal injury claims."
+  },
+  {
+    "term": "Negligence Per Se",
+    "cats": "injury",
+    "def": "Negligence established as a matter of law because the defendant violated a safety statute designed to protect the class of persons that includes the plaintiff (e.g., a driver running a stop sign)."
+  },
+  {
+    "term": "Negligent Entrustment",
+    "cats": "injury",
+    "def": "A claim that an owner negligently allowed someone unfit (impaired, unlicensed, known reckless driver) to operate their vehicle. Used to reach the owner's insurance when the driver's coverage is inadequate."
+  },
+  {
+    "term": "Negligent Hiring",
+    "cats": "injury",
+    "def": "An employer's failure to use reasonable care in hiring an employee whose dangerous propensities — known or discoverable — cause harm to a third party. A separate path to corporate liability."
+  },
+  {
+    "term": "Negligent Infliction of Emotional Distress",
+    "cats": "injury",
+    "def": "A tort permitting recovery for emotional harm caused by another's negligence. Missouri requires a 'zone of danger' — the plaintiff must have been at physical risk or witnessed harm to a close family member."
+  },
+  {
+    "term": "Negligent Security",
+    "cats": "injury",
+    "def": "A premises-liability claim against a property owner whose inadequate security (lighting, locks, guards, cameras) foreseeably enabled a criminal attack on a visitor. Common in apartment, hotel, and parking-lot cases."
+  },
+  {
+    "term": "No Contest Plea",
+    "cats": "criminal dwi",
+    "def": "A nolo contendere plea in which the defendant accepts the punishment without admitting guilt. Useful when a parallel civil case is pending."
+  },
+  {
+    "term": "Nolle Prosequi",
+    "cats": "criminal",
+    "def": "A formal entry by the prosecutor that the case will not be pursued further. Functionally a dismissal, though it may be re-filed within the statute of limitations."
+  },
+  {
+    "term": "Non-Economic Damages",
+    "cats": "injury",
+    "def": "Compensation for losses without a clear dollar value — pain, suffering, emotional distress, disfigurement, and loss of enjoyment of life."
+  },
+  {
+    "term": "Open Container",
+    "cats": "dwi traffic",
+    "def": "An offense for possessing an open alcohol container in the passenger area of a vehicle, regardless of whether the driver is impaired."
+  },
+  {
+    "term": "Order of Protection",
+    "cats": "criminal",
+    "def": "A civil court order requiring one person to refrain from contacting or approaching another. Violations are misdemeanor or felony criminal offenses."
+  },
+  {
+    "term": "Ordinance Violation",
+    "cats": "traffic criminal",
+    "def": "A breach of a city or county law, generally heard in municipal court. Typically does not produce a permanent state criminal record."
+  },
+  {
+    "term": "Out-of-Pocket Expenses",
+    "cats": "injury",
+    "def": "Costs the plaintiff personally paid as a result of the injury — copays, transportation to medical appointments, prescriptions, household help. Recoverable as economic damages with receipts."
+  },
+  {
+    "term": "OWI (Operating While Intoxicated)",
+    "cats": "dwi",
+    "def": "A DUI variant some states use; Missouri uses 'DWI' but charges may be filed federally on military bases or in tribal lands as 'OWI.'"
+  },
+  {
+    "term": "Parole",
+    "cats": "criminal",
+    "def": "Supervised release of an inmate before completing the full sentence, conditioned on compliance with rules set by the parole board."
+  },
+  {
+    "term": "Past Medical Expenses",
+    "cats": "injury",
+    "def": "Medical bills already incurred at the time of settlement or trial — emergency room, hospital, physician, physical therapy, prescriptions. Generally the easiest damages to prove with billing records."
+  },
+  {
+    "term": "Pedestrian Accident",
+    "cats": "injury",
+    "def": "An injury claim brought when a vehicle strikes a person on foot. Pedestrians struck by cars frequently suffer catastrophic injuries — broken bones, brain trauma, or death."
+  },
+  {
+    "term": "Peremptory Challenge",
+    "cats": "criminal general",
+    "def": "A juror strike during selection requiring no stated reason — limited in number and subject to constitutional limits (no race or gender basis under Batson v. Kentucky)."
+  },
+  {
+    "term": "Perjury",
+    "cats": "criminal",
+    "def": "Knowingly making a false statement under oath about a material fact. A Class E felony in Missouri."
+  },
+  {
+    "term": "Permanent Disability",
+    "cats": "workcomp",
+    "def": "A lasting physical or mental impairment that limits an injured worker's ability to earn. Rated as a percentage of the body or a body part once MMI is reached."
+  },
+  {
+    "term": "Permanent Impairment",
+    "cats": "injury workcomp",
+    "def": "A medical condition that remains after maximum medical improvement and will continue to limit the patient's function indefinitely. Translates into permanent partial or permanent total disability awards."
+  },
+  {
+    "term": "PIP (Personal Injury Protection)",
+    "cats": "injury",
+    "def": "A no-fault auto-insurance coverage in some states that pays the policyholder's medical bills and lost wages regardless of fault. Missouri does not mandate PIP; some carriers offer it optionally."
+  },
+  {
+    "term": "Police Report",
+    "cats": "injury criminal",
+    "def": "The official law-enforcement narrative of an incident. Critical evidence in injury cases — contains the responding officer's findings on fault, witness statements, and citation issuance. Pull the report number on the day of the crash if possible."
+  },
+  {
+    "term": "Power of Attorney",
+    "cats": "estate",
+    "def": "A legal document authorizing one person (the agent) to act on another person's behalf in financial, healthcare, or other matters."
+  },
+  {
+    "term": "Pre-Existing Condition",
+    "cats": "injury workcomp",
+    "def": "A health condition that existed before the injury at issue. Missouri's eggshell-skull rule protects plaintiffs: defendants take the plaintiff as they find them and are liable for the full aggravation of pre-existing conditions."
+  },
+  {
+    "term": "Preliminary Hearing",
+    "cats": "criminal",
+    "def": "A pretrial hearing in felony cases at which the state must show probable cause to bind the case over for trial. Defendants frequently waive it strategically."
+  },
+  {
+    "term": "Premeditation",
+    "cats": "criminal",
+    "def": "The mental element required for first-degree murder — the defendant had time to reflect on the act, however briefly, before committing it."
+  },
+  {
+    "term": "Premises Liability",
+    "cats": "injury",
+    "def": "A property owner's legal responsibility for injuries caused by unsafe conditions on the property — slip-and-falls, inadequate security, falling objects, dog bites, swimming pool accidents."
+  },
+  {
+    "term": "Preponderance of the Evidence",
+    "cats": "general injury",
+    "def": "The standard of proof in civil cases — more likely than not (greater than 50%). Far lower than the criminal 'beyond a reasonable doubt' standard."
+  },
+  {
+    "term": "Pretrial Conference",
+    "cats": "criminal",
+    "def": "A scheduled meeting between the judge and the parties to address motions, evidence, and possible plea before the case proceeds to trial."
+  },
+  {
+    "term": "Pro Bono",
+    "cats": "general",
+    "def": "Professional services rendered without charge, typically to those who cannot afford counsel. Latin: 'for the public good.'"
+  },
+  {
+    "term": "Pro Se",
+    "cats": "general",
+    "def": "Representing oneself in court without a lawyer. Almost always a strategic mistake in serious matters; even lawyers hire other lawyers when sued."
+  },
+  {
+    "term": "Probable Cause",
+    "cats": "criminal dwi",
+    "def": "The legal standard required to justify an arrest, a search warrant, or a charging decision."
+  },
+  {
+    "term": "Probate",
+    "cats": "estate",
+    "def": "The court-supervised process of validating a will, paying the deceased's debts, and distributing assets to beneficiaries."
+  },
+  {
+    "term": "Probation",
+    "cats": "criminal dwi",
+    "def": "Court-supervised release in lieu of jail, conditioned on rules such as no new offenses, drug testing, or community service."
+  },
+  {
+    "term": "Product Liability",
+    "cats": "injury",
+    "def": "A claim against a manufacturer, distributor, retailer, or designer of a defective product that caused injury."
+  },
+  {
+    "term": "Property Damage",
+    "cats": "injury",
+    "def": "Damage to a vehicle, structure, or personal property — recoverable separately from bodily injury in most accident claims."
+  },
+  {
+    "term": "Proximate Cause",
+    "cats": "injury",
+    "def": "The legal cause of an injury — not just the factual 'but-for' cause but a cause sufficiently direct and foreseeable to support liability. Can be the dispositive issue in cases with intervening events."
+  },
+  {
+    "term": "Public Defender",
+    "cats": "criminal",
+    "def": "A government-paid attorney appointed for indigent defendants. The Missouri Public Defender system is overworked; private counsel can devote substantially more time per case."
+  },
+  {
+    "term": "Pure Comparative Fault",
+    "cats": "injury",
+    "def": "Missouri's rule, adopted by the Missouri Supreme Court in Gustafson v. Benda (1983): a plaintiff's recovery is reduced by their percentage of fault, but recovery is never barred entirely. A plaintiff 90% at fault still recovers 10% of damages."
+  },
+  {
+    "term": "Rear-End Collision",
+    "cats": "injury",
+    "def": "A crash in which the front of one vehicle strikes the rear of another. Liability is presumptively on the rear driver in Missouri, who is expected to maintain a safe following distance. Common cause of cervical-spine and back injuries."
+  },
+  {
+    "term": "Reasonable Doubt",
+    "cats": "criminal",
+    "def": "The high standard of proof in criminal cases. The prosecution must prove every element of the offense beyond a reasonable doubt to convict."
+  },
+  {
+    "term": "Reasonable Person",
+    "cats": "injury",
+    "def": "The legal fiction used to define ordinary negligence — what a person of average prudence and judgment would do under similar circumstances. Conduct falling below this standard is negligent."
+  },
+  {
+    "term": "Recall (Product)",
+    "cats": "injury",
+    "def": "A manufacturer or regulator notice that a product has a safety defect and should be returned, repaired, or replaced. Recall data is admissible evidence of defect in product-liability claims."
+  },
+  {
+    "term": "Recidivism",
+    "cats": "criminal",
+    "def": "The tendency of a convicted person to re-offend. Missouri sentencing statutes increase penalties for repeat offenders under prior-offender, persistent-offender, and chronic-offender statutes."
+  },
+  {
+    "term": "Reckless Driving",
+    "cats": "traffic criminal",
+    "def": "Operating a vehicle with willful disregard for the safety of persons or property. Often filed as a charge reduction from DWI in Missouri."
+  },
+  {
+    "term": "Reckless Endangerment",
+    "cats": "criminal",
+    "def": "Conduct that creates a substantial risk of serious physical injury to another person. Charged as a misdemeanor or felony depending on the harm risked."
+  },
+  {
+    "term": "Refusal",
+    "cats": "dwi",
+    "def": "Declining to submit to a chemical test after a DWI arrest. Triggers automatic one-year license revocation under Missouri's implied-consent law."
+  },
+  {
+    "term": "Repeat Offender",
+    "cats": "dwi criminal",
+    "def": "A defendant with prior convictions, exposed to enhanced penalties under habitual-offender or persistent-offender statutes."
+  },
+  {
+    "term": "Res Ipsa Loquitur",
+    "cats": "injury",
+    "def": "Latin: 'the thing speaks for itself.' A doctrine that allows negligence to be inferred from the very nature of the accident — a barrel falling from a warehouse window, a sponge left in surgery — when the instrumentality was in the defendant's exclusive control and the event would not ordinarily occur without negligence."
+  },
+  {
+    "term": "Reservation of Rights",
+    "cats": "injury",
+    "def": "An insurance carrier's letter informing its policyholder that it will defend a claim but reserves the right to deny coverage later if certain facts are established. A red flag worth careful attention."
+  },
+  {
+    "term": "Retainer",
+    "cats": "general",
+    "def": "An advance fee a client pays to secure an attorney's services. Most criminal, traffic, and license matters at our firm are flat-fee — not hourly retainers."
+  },
+  {
+    "term": "Revocable Living Trust",
+    "cats": "estate",
+    "def": "An estate-planning instrument that holds assets during the grantor's lifetime, can be amended at any time, and passes assets to beneficiaries at death without probate."
+  },
+  {
+    "term": "Right to Counsel",
+    "cats": "criminal",
+    "def": "The Sixth Amendment guarantee of legal representation in criminal prosecutions — and to appointed counsel if the defendant cannot afford one."
+  },
+  {
+    "term": "Scarring",
+    "cats": "injury",
+    "def": "Permanent skin damage from an injury or surgery. A specific recoverable element of disfigurement damages, particularly significant for visible scars on the face, neck, hands, or arms."
+  },
+  {
+    "term": "Seat Belt Defense",
+    "cats": "injury",
+    "def": "A defense argument that the plaintiff's failure to wear a seat belt should reduce damages. Missouri RSMo § 307.178 limits the seat-belt defense to a 1% reduction maximum — far less than insurers often imply."
+  },
+  {
+    "term": "Self-Defense",
+    "cats": "criminal",
+    "def": "A justification defense to charges of force used against another. Missouri's castle doctrine (RSMo § 563.031) and stand-your-ground principles set the framework."
+  },
+  {
+    "term": "Sentencing",
+    "cats": "criminal",
+    "def": "The phase of a criminal case where the judge imposes punishment after a guilty plea or conviction."
+  },
+  {
+    "term": "Sixth Amendment",
+    "cats": "criminal",
+    "def": "The constitutional guarantee of the right to a speedy public trial, an impartial jury, confrontation of witnesses, compulsory process, and counsel."
+  },
+  {
+    "term": "Slip and Fall",
+    "cats": "injury",
+    "def": "A premises-liability claim arising when a person is injured by falling on someone else's property due to an unsafe condition."
+  },
+  {
+    "term": "Soft Tissue Injury",
+    "cats": "injury",
+    "def": "Damage to muscles, ligaments, tendons, or other connective tissue — sprains, strains, contusions. Often dismissed by insurers as minor but can produce lasting pain, particularly cervical and lumbar strains."
+  },
+  {
+    "term": "Special Damages",
+    "cats": "injury",
+    "def": "Economic damages with a specific dollar value — medical bills, lost wages, property damage. Distinct from general/non-economic damages like pain and suffering."
+  },
+  {
+    "term": "Speedy Trial",
+    "cats": "criminal",
+    "def": "The Sixth Amendment guarantee of trial without unreasonable delay. Missouri statute supplements with specific time limits depending on whether the defendant is in custody."
+  },
+  {
+    "term": "Spinal Cord Injury",
+    "cats": "injury",
+    "def": "Damage to the bundle of nerves running through the vertebral column, ranging from incomplete (some function preserved) to complete (no function below the level of injury). One of the highest-value claim categories — typical lifetime cost exceeds several million dollars."
+  },
+  {
+    "term": "Spoliation of Evidence",
+    "cats": "injury general",
+    "def": "The intentional or negligent destruction or alteration of evidence relevant to ongoing or anticipated litigation. Triggers presumptions and sanctions against the spoliating party."
+  },
+  {
+    "term": "SR-22",
+    "cats": "dwi traffic",
+    "def": "A certificate of high-risk auto insurance Missouri requires after a DWI or certain license violations, kept on file with the Department of Revenue for a period set by statute (typically two years from the conviction date for a first alcohol-related offense)."
+  },
+  {
+    "term": "Standard of Care",
+    "cats": "injury",
+    "def": "The level of care a reasonable professional in the same field would provide. Establishing a deviation from the standard is the threshold issue in any malpractice case."
+  },
+  {
+    "term": "Standing",
+    "cats": "general",
+    "def": "A party's legal right to bring a particular lawsuit. Requires actual injury, causation, and redressability."
+  },
+  {
+    "term": "Statute of Limitations",
+    "cats": "general injury",
+    "def": "The legal deadline for filing a lawsuit. Missouri's general personal-injury limit is five years (RSMo &sect;516.120)."
+  },
+  {
+    "term": "Stipulation",
+    "cats": "general",
+    "def": "An agreement between the parties on a fact, document, or procedure that removes it from dispute and saves trial time."
+  },
+  {
+    "term": "Strict Liability",
+    "cats": "injury",
+    "def": "A liability standard that does not require proof of negligence, applied to defective products and abnormally dangerous activities."
+  },
+  {
+    "term": "Subrogation",
+    "cats": "workcomp injury",
+    "def": "An insurer's right to recover benefits it paid by stepping into the injured party's claim against the at-fault third party."
+  },
+  {
+    "term": "Summary Judgment",
+    "cats": "general",
+    "def": "A pretrial ruling that decides a case (or part of one) without trial, granted when the material facts are undisputed and one side is entitled to win as a matter of law."
+  },
+  {
+    "term": "Summons",
+    "cats": "general",
+    "def": "A formal court notice requiring a person to appear in court or to respond to a complaint within a set period."
+  },
+  {
+    "term": "Survival Action",
+    "cats": "injury",
+    "def": "A claim brought by the estate of a deceased person to recover damages the decedent could have recovered had they survived — pre-death pain, medical bills, lost earnings. Distinct from a wrongful-death claim, which is brought by survivors for their own losses."
+  },
+  {
+    "term": "Suspended License",
+    "cats": "dwi traffic",
+    "def": "A temporary withdrawal of driving privileges, commonly imposed for accumulating points, failing to maintain insurance, or following a DWI arrest."
+  },
+  {
+    "term": "Testimony",
+    "cats": "general",
+    "def": "Evidence given by a witness under oath, in court or in deposition."
+  },
+  {
+    "term": "Tolling",
+    "cats": "general injury",
+    "def": "The pausing or extension of a statute-of-limitations period due to circumstances such as the plaintiff's minority, mental incapacity, or the defendant's absence from the state."
+  },
+  {
+    "term": "Tort",
+    "cats": "injury",
+    "def": "A civil wrong, other than a breach of contract, for which the law provides a remedy. Most personal injury cases are tort cases."
+  },
+  {
+    "term": "Tortfeasor",
+    "cats": "injury",
+    "def": "The party legally responsible for committing a tort and causing harm to another."
+  },
+  {
+    "term": "Total Loss",
+    "cats": "injury",
+    "def": "An insurance determination that a damaged vehicle's repair cost exceeds its actual cash value. The carrier pays the ACV and takes title to the vehicle."
+  },
+  {
+    "term": "Toxic Tort",
+    "cats": "injury",
+    "def": "An injury claim arising from exposure to a dangerous substance — asbestos, benzene, chemicals, contaminated water. Typically requires expert epidemiology and dose-response testimony."
+  },
+  {
+    "term": "Traumatic Brain Injury (TBI)",
+    "cats": "injury",
+    "def": "Brain damage caused by a blow, jolt, or penetrating injury, ranging from mild concussion to permanent disability. One of the highest-value claim categories in personal injury law."
+  },
+  {
+    "term": "Treating Physician",
+    "cats": "injury workcomp",
+    "def": "The doctor providing actual care to the injured person. Treating-physician testimony often carries more weight with juries than that of a hired expert."
+  },
+  {
+    "term": "Trial",
+    "cats": "general criminal",
+    "def": "The formal in-court proceeding where evidence is presented and a verdict is reached, either by a judge (bench trial) or by a jury."
+  },
+  {
+    "term": "Umbrella Policy",
+    "cats": "injury",
+    "def": "A liability insurance policy that provides additional coverage beyond the limits of the underlying auto or homeowner's policy, typically $1 million or more. Critical to check for in serious-injury cases."
+  },
+  {
+    "term": "Underinsured Motorist Coverage",
+    "cats": "injury",
+    "def": "An auto-insurance coverage that pays the difference when an at-fault driver carries some — but not enough — liability insurance to cover your damages."
+  },
+  {
+    "term": "Vehicular Homicide",
+    "cats": "dwi criminal",
+    "def": "Causing a death while operating a vehicle, often charged when alcohol, drugs, or recklessness is involved. Prosecuted in Missouri as involuntary manslaughter."
+  },
+  {
+    "term": "Vehicular Manslaughter",
+    "cats": "dwi criminal",
+    "def": "Causing another person's death while driving, often charged when alcohol, drugs, or recklessness is involved."
+  },
+  {
+    "term": "Venue",
+    "cats": "general",
+    "def": "The geographic location where a case is heard. Choosing the right venue — and challenging the wrong one — can meaningfully affect outcomes."
+  },
+  {
+    "term": "Vicarious Liability",
+    "cats": "injury",
+    "def": "Legal responsibility one party bears for another's actions — most commonly an employer for an employee's on-the-job conduct (respondeat superior)."
+  },
+  {
+    "term": "Wage Loss",
+    "cats": "workcomp injury",
+    "def": "Lost income from missed work, recoverable as part of a personal injury or workers' compensation claim."
+  },
+  {
+    "term": "Waiver",
+    "cats": "general criminal",
+    "def": "A voluntary, knowing relinquishment of a right. Common waivers include preliminary hearing, jury trial, and right to counsel — each requires a colloquy on the record."
+  },
+  {
+    "term": "Whiplash",
+    "cats": "injury",
+    "def": "A neck injury caused by rapid back-and-forth motion of the head, common in rear-end collisions. Symptoms can be delayed and persistent."
+  },
+  {
+    "term": "Wiretap",
+    "cats": "criminal",
+    "def": "Government interception of telephonic or electronic communications, requiring a court order under federal Title III or the Missouri wiretap statute. Evidence obtained without a valid warrant is suppressible."
+  },
+  {
+    "term": "Witness",
+    "cats": "general",
+    "def": "A person who provides testimony about facts relevant to a case."
+  },
+  {
+    "term": "Witness Statement",
+    "cats": "injury general",
+    "def": "A written or recorded account of an incident given by someone who observed it. Should be obtained on the day of the event when memories are sharp; carriers often record statements early to lock in their preferred narrative."
+  },
+  {
+    "term": "Workers' Compensation",
+    "cats": "workcomp",
+    "def": "A no-fault state insurance system providing medical care and partial wage replacement to employees injured on the job."
+  },
+  {
+    "term": "Wrongful Death",
+    "cats": "injury",
+    "def": "A civil claim brought by the survivors of a person who died as a result of another party's negligence or wrongful act."
+  },
+  {
+    "term": "Zero Tolerance",
+    "cats": "dwi",
+    "def": "Missouri rule making it a violation for any driver under twenty-one to operate a vehicle with detectable alcohol — a far lower threshold than the 0.08% standard for adults."
+  },
+  {
+    "term": "Kidnapping",
+    "cats": "criminal",
+    "def": "Unlawful seizure or confinement of a person by force or fear. A serious felony with mandatory minimum sentences if a child is involved."
+  }
+]

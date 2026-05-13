@@ -1,0 +1,241 @@
+{
+  "Negligence": [
+    "Comparative Fault",
+    "Damages",
+    "Duty of Care",
+    "Proximate Cause"
+  ],
+  "Comparative Fault": [
+    "Negligence",
+    "Comparative Negligence",
+    "Modified Comparative Fault"
+  ],
+  "DWI": [
+    "BAC (Blood Alcohol Concentration)",
+    "Implied Consent",
+    "Field Sobriety Test",
+    "Breathalyzer"
+  ],
+  "BAC (Blood Alcohol Concentration)": [
+    "DWI",
+    "Breathalyzer",
+    "Blood Alcohol Test"
+  ],
+  "Implied Consent": [
+    "DWI",
+    "Refusal",
+    "BAC (Blood Alcohol Concentration)"
+  ],
+  "Field Sobriety Test": [
+    "DWI",
+    "Horizontal Gaze Nystagmus",
+    "Drug Recognition Expert"
+  ],
+  "Statute of Limitations": [
+    "Discovery Rule",
+    "Tolling",
+    "Wrongful Death"
+  ],
+  "Wrongful Death": [
+    "Damages",
+    "Statute of Limitations",
+    "Survival Action"
+  ],
+  "Probate": [
+    "Will",
+    "Executor",
+    "Letters Testamentary",
+    "Intestate"
+  ],
+  "Will": [
+    "Probate",
+    "Executor",
+    "Codicil",
+    "Holographic Will"
+  ],
+  "Power of Attorney": [
+    "Durable Power of Attorney",
+    "Health Care Power of Attorney",
+    "Attorney-in-Fact"
+  ],
+  "Trust": [
+    "Living Trust",
+    "Revocable Trust",
+    "Beneficiary",
+    "Trustee"
+  ],
+  "Workers' Compensation": [
+    "MMI (Maximum Medical Improvement)",
+    "PPD",
+    "TTD",
+    "Average Weekly Wage"
+  ],
+  "Expungement": [
+    "Sealed Record",
+    "Pardon",
+    "Set Aside"
+  ],
+  "Probable Cause": [
+    "Reasonable Suspicion",
+    "Search Warrant",
+    "Arrest Warrant"
+  ],
+  "Miranda Rights": [
+    "Custodial Interrogation",
+    "Right to Counsel",
+    "Self-Incrimination"
+  ],
+  "Plea Bargain": [
+    "Guilty Plea",
+    "Nolo Contendere",
+    "Sentencing"
+  ],
+  "Discovery": [
+    "Deposition",
+    "Interrogatories",
+    "Subpoena"
+  ],
+  "Deposition": [
+    "Discovery",
+    "Interrogatories",
+    "Witness"
+  ],
+  "Subpoena": [
+    "Discovery",
+    "Witness",
+    "Contempt"
+  ],
+  "Damages": [
+    "Compensatory Damages",
+    "Punitive Damages",
+    "Pain and Suffering"
+  ],
+  "Pain and Suffering": [
+    "Damages",
+    "Compensatory Damages",
+    "Non-Economic Damages"
+  ],
+  "Punitive Damages": [
+    "Damages",
+    "Compensatory Damages"
+  ],
+  "Hearsay": [
+    "Hearsay Exception",
+    "Admissibility",
+    "Witness"
+  ],
+  "Bail": [
+    "Bond",
+    "Bench Warrant",
+    "Arraignment"
+  ],
+  "Bond": [
+    "Bail",
+    "Bench Warrant",
+    "Surety"
+  ],
+  "Search Warrant": [
+    "Probable Cause",
+    "Knock and Announce",
+    "Fourth Amendment"
+  ],
+  "Battery": [
+    "Assault",
+    "Aggravated Assault",
+    "Domestic Assault"
+  ],
+  "Assault": [
+    "Battery",
+    "Aggravated Assault"
+  ],
+  "Comparative Negligence": [
+    "Comparative Fault",
+    "Contributory Negligence",
+    "Negligence"
+  ],
+  "Premises Liability": [
+    "Negligence",
+    "Slip and Fall",
+    "Duty of Care"
+  ],
+  "Slip and Fall": [
+    "Premises Liability",
+    "Negligence",
+    "Comparative Fault"
+  ],
+  "Uninsured Motorist Coverage": [
+    "Underinsured Motorist Coverage",
+    "PIP",
+    "Bodily Injury Liability Coverage"
+  ],
+  "Underinsured Motorist Coverage": [
+    "Uninsured Motorist Coverage",
+    "PIP"
+  ],
+  "Estate Tax": [
+    "Probate",
+    "Trust",
+    "Executor"
+  ],
+  "Living Will": [
+    "Health Care Power of Attorney",
+    "Advance Directive",
+    "Durable Power of Attorney"
+  ],
+  "Advance Directive": [
+    "Living Will",
+    "Health Care Power of Attorney"
+  ],
+  "MMI (Maximum Medical Improvement)": [
+    "Workers' Compensation",
+    "PPD",
+    "Permanent Disability"
+  ],
+  "Settlement": [
+    "Demand Letter",
+    "Mediation",
+    "Release"
+  ],
+  "Mediation": [
+    "Arbitration",
+    "Settlement",
+    "ADR"
+  ],
+  "Arbitration": [
+    "Mediation",
+    "ADR"
+  ],
+  "Burden of Proof": [
+    "Beyond a Reasonable Doubt",
+    "Preponderance of the Evidence",
+    "Clear and Convincing Evidence"
+  ],
+  "Beyond a Reasonable Doubt": [
+    "Burden of Proof",
+    "Preponderance of the Evidence"
+  ],
+  "Felony": [
+    "Misdemeanor",
+    "Sentencing",
+    "Class A Felony"
+  ],
+  "Misdemeanor": [
+    "Felony",
+    "Infraction",
+    "Sentencing"
+  ],
+  "Bench Warrant": [
+    "Arrest Warrant",
+    "Failure to Appear",
+    "Bond"
+  ],
+  "Hospital Lien Statute": [
+    "Statutory Lien",
+    "Subrogation",
+    "Medical Bills"
+  ],
+  "Subrogation": [
+    "Hospital Lien Statute",
+    "Insurance"
+  ]
+}

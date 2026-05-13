@@ -1,0 +1,28 @@
+/* ============================================================
+   Practice-area sub-pages (criminal, DWI, workers comp, traffic,
+   expungement, license, estate). Consolidated from inline blocks.
+   ============================================================ */
+.pa-item-card{display:flex;gap:24px;padding:28px 32px;background:var(--paper);border:1px solid var(--rule);border-radius:8px;transition:border-color 0.25s,transform 0.25s;text-decoration:none;color:inherit;cursor:pointer}
+.pa-item-card:hover{border-color:var(--brass);transform:translateY(-2px)}
+.pa-item-num{font-family:var(--mono);font-size:11px;letter-spacing:0.18em;color:var(--brass-d);font-weight:600;flex-shrink:0;padding-top:6px}
+.pa-item-card h3{font-family:var(--display);font-size:18px;font-weight:600;letter-spacing:-0.005em;text-transform:uppercase;margin-bottom:8px;color:var(--ink)}
+.pa-item-card p{font-size:14.5px;line-height:1.55;color:var(--muted)}
+.why-card{padding:28px;border-left:2px solid var(--brass);margin-bottom:20px}
+.why-num{font-family:var(--mono);font-size:10px;letter-spacing:0.22em;color:var(--brass);font-weight:600;text-transform:uppercase}
+.why-card h3{font-family:var(--display);font-size:22px;font-weight:500;letter-spacing:-0.01em;text-transform:uppercase;color:var(--paper);margin:8px 0 12px}
+.why-card p{font-size:15px;line-height:1.65;color:rgba(235,240,246,0.78)}
+.faq-list{max-width:920px;margin:0 auto}
+/* Dark-section FAQ overrides — scoped so they don't break the light-bg FAQ on faq.html */
+.section.dark .faq-item{border-bottom:1px solid rgba(255,255,255,0.10);border-top:0}
+.section.dark .faq-q{color:var(--paper)}
+.section.dark .faq-q .icn{color:var(--brass);border-color:rgba(201,166,107,0.40)}
+.section.dark .faq-q:hover{color:var(--brass-l)}
+.section.dark .faq-a p{color:rgba(235,240,246,0.78)}
+.related-card{padding:24px;background:var(--paper);border:1px solid var(--rule);transition:border-color 0.2s;display:block}
+.related-card:hover{border-color:var(--ink-3)}
+.related-card .ttl{font-family:var(--display);font-size:16px;font-weight:600;letter-spacing:0.005em;line-height:1.2;text-transform:uppercase;color:var(--ink);margin-bottom:8px}
+.related-card .desc{font-size:13.5px;color:var(--muted);line-height:1.5}
+/* article-foot back-link container */
+.article-foot-back{margin-top:48px;text-align:center}
+/* typography utility - bold weight without colour override */
+.t-bold{font-weight:600}

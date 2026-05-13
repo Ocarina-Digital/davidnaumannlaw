@@ -1,0 +1,196 @@
+/* ============================================================
+   Masthead — two-tone navy + paper.
+   Top: navy kicker slug (paper text, brass accents).
+   Below: paper main row (navy text, brass phone CTA).
+   Magazine-cover look: dark slug above white masthead.
+   ============================================================ */
+.site-header{position:fixed;top:18px;left:0;right:0;z-index:80;background:transparent;transition:top 0.4s var(--ease),transform 0.4s var(--ease);padding:0 clamp(12px,2vw,28px)}
+.site-header.scrolled{top:10px}
+.site-header.hide{transform:translateY(-160%)}/* Top kicker slug — solid navy ink, paper text, brass accents */
+/* Reconstruct kicker as a single inline flex with all content */
+@media (max-width:780px){}
+
+/* Main masthead — floating paper bubble (rounded pill) */
+.header-inner{background:rgba(251,251,250,0.92);max-width:var(--max);margin:0 auto;padding:12px 14px 12px 22px;display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:clamp(18px,3vw,40px);border:1px solid rgba(15,29,51,0.08);border-radius:100px;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);box-shadow:0 1px 0 rgba(255,255,255,0.6) inset,0 10px 32px -14px rgba(15,29,51,0.14);transition:padding 0.4s var(--ease),background 0.4s var(--ease),box-shadow 0.4s var(--ease),border-color 0.4s var(--ease)}
+.site-header.scrolled .header-inner{background:rgba(251,251,250,0.97);padding:10px 12px 10px 18px;box-shadow:0 1px 0 rgba(255,255,255,0.65) inset,0 14px 36px -16px rgba(15,29,51,0.20);border-color:rgba(15,29,51,0.14)}
+
+/* Brand on paper — navy text, brass tag */
+.brand{display:flex;align-items:center;gap:16px;text-decoration:none;color:var(--ink)}
+.brand-mark{width:42px;height:42px;background:var(--ink);display:grid;place-items:center;flex-shrink:0;border-radius:4px;overflow:hidden;transition:transform 0.3s var(--ease),box-shadow 0.3s var(--ease);position:relative}
+.brand-mark::after{content:"";position:absolute;inset:0;border:1px solid rgba(201,166,107,0.40);border-radius:4px;pointer-events:none}
+.brand:hover .brand-mark{transform:translateY(-1px);box-shadow:0 6px 18px -8px rgba(15,29,51,0.30)}
+.brand:hover .brand-mark::after{border-color:rgba(201,166,107,0.65)}
+.brand-mark img{width:30px;height:30px;object-fit:contain}
+.brand-mark svg{width:22px;height:22px;object-fit:contain}
+.foot-brand .brand-mark{width:42px;height:42px;border-radius:6px;background:var(--ink)}
+.foot-brand .brand-mark::after{display:none}
+.foot-brand .brand-mark img{width:32px;height:32px}
+.foot-brand .brand-name{font-size:12px;color:var(--paper)}
+.foot-brand .brand-tag{font-size:9px;color:var(--brass);display:block}
+.brand-text{display:flex;flex-direction:column;line-height:1;gap:6px}
+.brand-name{font-family:var(--display);font-size:21px;font-weight:500;letter-spacing:-0.018em;text-transform:none;font-variation-settings:'opsz' 96,'SOFT' 30;white-space:nowrap;color:var(--ink);line-height:0.95}
+.brand-tag{font-family:var(--mono);font-size:9.5px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:var(--brass-d);line-height:1;display:block}
+/* Primary nav on paper — navy labels with vertical hairline between each link */
+.nav-primary{display:flex;align-items:center;justify-content:center;gap:0;position:relative;flex-wrap:nowrap;min-width:0}
+.nav-primary a{position:relative;padding:8px clamp(9px,1.05vw,16px);font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-2);text-decoration:none;transition:color 0.25s var(--ease);border-right:1px solid rgba(15,29,51,0.16);white-space:nowrap;line-height:1}
+.nav-primary a:last-child{border-right:none}
+.nav-primary a:hover{color:var(--ink)}
+.nav-primary a.active{color:var(--ink)}
+.nav-primary a::after{content:"";position:absolute;left:50%;right:auto;bottom:-2px;width:0;height:1.5px;background:var(--brass);transform:translateX(-50%);transition:width 0.3s var(--ease),background 0.3s var(--ease);border-radius:1px}
+.nav-primary a:hover::after{width:18px}
+.nav-primary a.active::after{width:22px;background:var(--brass-d)}
+.nav-indicator{display:none}
+@media (min-width:1281px){.nav-primary a{padding:8px clamp(11px,1.25vw,18px);font-size:11px;letter-spacing:0.16em}}
+@media (max-width:1180px){.nav-primary a{padding:7px clamp(7px,0.85vw,12px);font-size:10px;letter-spacing:0.12em}}
+@media (max-width:760px){.nav-primary a{border-right:none}}
+
+/* Phone CTA — strong conversion focus: brass-icon + "FREE CONSULTATION" eyebrow + phone number */
+.header-tel{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--paper);padding:8px 18px 8px 8px;background:var(--ink);border:1px solid var(--ink);border-radius:100px;transition:background 0.25s var(--ease),border-color 0.25s var(--ease),transform 0.25s var(--ease),box-shadow 0.3s var(--ease);box-shadow:0 4px 12px -4px rgba(15,29,51,0.30)}
+.header-tel:hover{background:#1a2942;border-color:#1a2942;transform:translateY(-1px);box-shadow:0 8px 20px -6px rgba(15,29,51,0.40)}
+.header-tel-icon{width:32px;height:32px;border-radius:50%;background:var(--brass);display:inline-flex;align-items:center;justify-content:center;color:var(--ink);flex-shrink:0;transition:background 0.25s var(--ease),transform 0.4s var(--ease)}
+.header-tel:hover .header-tel-icon{background:var(--brass-l);transform:rotate(-10deg)}
+.header-tel-icon svg{width:14px;height:14px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.header-tel-text{display:flex;flex-direction:column;line-height:1.05;gap:3px}
+.header-tel-eb{display:block;font-family:var(--mono);font-size:9px;font-weight:700;letter-spacing:0.20em;text-transform:uppercase;color:var(--brass)}
+.header-tel-num{display:block;font-family:var(--body);font-size:14.5px;font-weight:700;letter-spacing:-0.01em;color:var(--paper);font-variant-numeric:tabular-nums;font-feature-settings:"tnum","kern";line-height:1}
+@media (max-width:1080px){.header-tel-eb{display:none}.header-tel-text{gap:0}}
+
+/* Default desktop spacing for the header CTA group (search button + phone pill) */
+.header-cta{display:flex;align-items:center;gap:14px}
+
+/* Mobile toggle on paper */
+.nav-toggle{display:none;width:42px;height:42px;border:1px solid rgba(15,29,51,0.18);border-radius:50%;align-items:center;justify-content:center;background:transparent;color:var(--ink);transition:border-color 0.25s,color 0.25s,background 0.25s;flex-shrink:0}
+.nav-toggle:hover,.nav-toggle:active{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.nav-toggle svg{width:20px;height:20px}
+
+/* Mobile compact phone — circular brass icon button, visible next to hamburger */
+.nav-tel-mobile{display:none;width:42px;height:42px;border-radius:50%;background:var(--brass);color:var(--ink);align-items:center;justify-content:center;text-decoration:none;flex-shrink:0;transition:background 0.25s var(--ease),transform 0.25s var(--ease)}
+.nav-tel-mobile:hover,.nav-tel-mobile:active{background:var(--brass-l);transform:scale(1.05)}
+.nav-tel-mobile svg{width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+@media (max-width:1180px){.nav-primary{gap:0}}
+@media (max-width:1080px){
+  .nav-primary,.header-cta .cta-pill,.header-cta .header-tel{display:none}
+  .nav-toggle,.nav-tel-mobile{display:inline-flex}
+  .header-cta{display:flex;align-items:center;gap:10px}
+  .header-inner{grid-template-columns:auto 1fr auto;padding:12px var(--gutter);gap:14px}
+  .site-header.scrolled .header-inner{padding:10px var(--gutter)}
+  /* Hide the mid-width kicker labels for breathing room; keep Est. 1979 */
+  }
+@media (max-width:680px){
+  /* Kill the kicker strip entirely on small phones — wins real estate for content */
+  }
+@media (max-width:560px){
+  .brand{gap:10px}
+  .brand-mark{width:36px;height:36px;border-radius:3px}
+  .brand-mark img{width:26px;height:26px}
+  .brand-text{gap:4px}
+  .brand-name{font-size:15px;letter-spacing:-0.012em}
+  .brand-tag{font-size:8px;letter-spacing:0.18em}
+  .header-inner{padding:10px 12px;gap:12px}
+}
+@media (max-width:480px){
+  /* Mobile bubble compression */
+  .header-inner{gap:10px;padding:9px 10px}
+  .nav-primary{display:none}
+}
+@media (max-width:380px){
+  /* Tightest phones — drop the brand-tag, keep only mark + name */
+  .brand-tag{display:none}
+  .header-cta{gap:8px}
+  .nav-toggle,.nav-tel-mobile{width:40px;height:40px}
+  .header-inner{padding:8px 9px;gap:8px}
+}
+@media (max-width:360px){
+  /* Ultra-narrow phones */
+  .brand{gap:8px}
+  .brand-name{font-size:13px;letter-spacing:-0.01em}
+  .header-inner{padding:8px 9px;gap:8px}
+  .nav-toggle,.nav-tel-mobile{width:38px;height:38px}
+}
+
+/* ============================================================
+   Mobile drawer — match the new warm dark masthead palette
+   ============================================================ */
+.mob-nav{position:fixed;inset:0;background:#15120e;color:var(--paper);z-index:200;padding:24px var(--gutter) calc(24px + env(safe-area-inset-bottom));transform:translateX(100%);transition:transform 0.45s var(--ease);display:flex;flex-direction:column;gap:24px;overflow-y:auto}
+.mob-nav.open{transform:translateX(0)}
+.mob-nav-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,0.08)}
+.mob-nav-head .brand-name{font-family:var(--display);font-size:16px;font-weight:500;letter-spacing:-0.012em;text-transform:none;color:var(--paper)}
+.mob-nav-close{width:42px;height:42px;border:1px solid rgba(255,255,255,0.15);border-radius:4px;display:grid;place-items:center;color:var(--paper);background:transparent;transition:border-color 0.2s,background 0.2s}
+.mob-nav-close:active{background:rgba(255,255,255,0.06);border-color:var(--brass)}
+.mob-nav ul{display:flex;flex-direction:column;gap:0;padding:8px 0}
+.mob-nav a{display:flex;align-items:center;justify-content:space-between;font-family:var(--display);font-size:clamp(22px,5vw,30px);font-weight:500;letter-spacing:-0.014em;text-transform:none;color:var(--paper);padding:18px 0;border-bottom:1px solid rgba(255,255,255,0.06);transition:color 0.2s,padding-left 0.3s var(--ease);font-variation-settings:'opsz' 60,'SOFT' 30}
+.mob-nav a::after{content:"→";color:var(--brass);font-family:var(--body);font-size:18px;opacity:0;transform:translateX(-6px);transition:opacity 0.25s var(--ease),transform 0.25s var(--ease)}
+.mob-nav a:active{color:var(--brass-l);padding-left:6px}
+.mob-nav a:active::after{opacity:1;transform:translateX(0)}
+.mob-nav-foot{margin-top:auto;padding-top:20px;border-top:1px solid rgba(255,255,255,0.10);font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:rgba(235,240,246,0.55);display:flex;flex-direction:column;gap:14px}
+.mob-nav-foot a{font-family:var(--body);font-size:24px;font-weight:700;letter-spacing:-0.01em;text-transform:none;color:var(--brass);font-variant-numeric:tabular-nums;font-feature-settings:"tnum","kern"}
+.mob-nav-foot span{color:rgba(235,240,246,0.6);font-family:var(--body);font-size:13px;font-weight:400;letter-spacing:0;text-transform:none;line-height:1.5}
+.mob-nav{position:fixed;inset:0;background:var(--ink);color:var(--paper);z-index:200;padding:32px var(--gutter);transform:translateX(100%);transition:transform 0.45s var(--ease);display:flex;flex-direction:column;gap:32px}
+.mob-nav.open{transform:translateX(0)}
+.mob-nav-head{display:flex;align-items:center;justify-content:space-between}
+.mob-nav-close{width:42px;height:42px;border:1px solid rgba(255,255,255,0.15);display:grid;place-items:center;color:var(--paper)}
+.mob-nav ul{display:flex;flex-direction:column;gap:0}
+.mob-nav a{display:block;font-family:var(--display);font-size:clamp(28px,5vw,40px);font-weight:600;letter-spacing:0.005em;text-transform:uppercase;color:var(--paper);padding:14px 0;border-bottom:1px solid rgba(255,255,255,0.08);transition:color 0.2s,padding-left 0.3s var(--ease)}
+.mob-nav a:hover{color:var(--brass-l);padding-left:8px}
+.mob-nav-foot{margin-top:auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08);font-size:14px;color:var(--muted-l);display:flex;flex-direction:column;gap:8px}
+.mob-nav-foot a{color:var(--brass-l);font-size:22px;font-family:var(--display);letter-spacing:0.04em}
+
+/* === MOBILE MASTHEAD OPACITY FIX ===
+ * On phones the translucent glassmorphism reads as "overlay on top of
+ * content" rather than as polish. Force fully opaque background +
+ * stronger separation shadow at mobile breakpoints.
+ */
+@media (max-width:760px){
+  .header-inner{
+    background:rgba(251,251,250,1);
+    border-color:rgba(15,29,51,0.14);
+    box-shadow:0 1px 0 rgba(255,255,255,0.65) inset,
+               0 8px 24px -8px rgba(15,29,51,0.18),
+               0 2px 8px -2px rgba(15,29,51,0.12);
+    backdrop-filter:none;
+    -webkit-backdrop-filter:none;
+  }
+  .site-header.scrolled .header-inner{
+    background:rgba(251,251,250,1);
+    box-shadow:0 1px 0 rgba(255,255,255,0.7) inset,
+               0 12px 28px -10px rgba(15,29,51,0.24),
+               0 3px 10px -2px rgba(15,29,51,0.16);
+  }
+}
+
+/* Scroll-margin so deep-linked anchors land BELOW the fixed masthead,
+ * not under it. ~96px = masthead height (~64-70px) + top offset (18px) +
+ * a little breathing room.
+ */
+:target{scroll-margin-top:96px}
+[id]{scroll-margin-top:96px}
+@media (max-width:760px){
+  :target{scroll-margin-top:84px}
+  [id]{scroll-margin-top:84px}
+}
+
+/* === MOBILE MASTHEAD RIGHT-EDGE BREATHING ROOM ===
+ * On phones, the hamburger button sits too close to the curved bubble
+ * edge — the rounded pill terminates near the hamburger's right border,
+ * which reads as "the button is being clipped." Add extra right-side
+ * padding inside the bubble so all three right-side controls have a
+ * clear margin from the curve.
+ */
+@media (max-width:560px){
+  .header-inner{padding:9px 16px 9px 12px}
+  .site-header.scrolled .header-inner{padding:8px 16px 8px 12px}
+}
+@media (max-width:480px){
+  .header-inner{padding:9px 14px 9px 10px;gap:10px}
+  .site-header.scrolled .header-inner{padding:8px 14px 8px 10px}
+  .header-cta{gap:8px}
+}
+@media (max-width:380px){
+  .header-inner{padding:8px 13px 8px 9px}
+  .site-header.scrolled .header-inner{padding:7px 13px 7px 9px}
+  .header-cta{gap:6px}
+  .nav-toggle,.nav-tel-mobile{width:40px;height:40px}
+  .nav-search{width:36px;height:36px}
+}
+@media (

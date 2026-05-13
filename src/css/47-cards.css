@@ -1,0 +1,79 @@
+/* ============================================================
+   Component & utility classes
+   Replaces high-frequency inline style="" patterns sitewide.
+   ============================================================ */
+
+/* Light card — primary card pattern, used in most light-bg sections */
+.dnl-card{display:block;padding:clamp(28px,2.6vw,36px);background:var(--paper);border:1px solid var(--rule);border-radius:12px;text-decoration:none;color:var(--ink);transition:border-color 0.25s var(--ease),transform 0.25s var(--ease),box-shadow 0.25s var(--ease)}
+a.dnl-card:hover{border-color:var(--brass);transform:translateY(-2px);box-shadow:0 12px 32px -16px rgba(15,29,51,0.18)}
+.dnl-card .eyebrow{margin-bottom:16px}
+.dnl-card h3{font-family:var(--display);font-size:clamp(20px,1.8vw,24px);font-weight:500;letter-spacing:-0.005em;line-height:1.18;margin-bottom:12px;color:var(--ink)}
+.dnl-card p{color:var(--muted);line-height:1.65;font-size:15px}
+
+/* Dark card — used inside .section.dark and similar */
+.dnl-card-dark{display:block;padding:clamp(26px,2.4vw,32px);background:var(--ink-2);border:1px solid rgba(255,255,255,0.08);border-radius:12px;text-decoration:none;color:var(--paper);transition:border-color 0.25s var(--ease),transform 0.25s var(--ease),background 0.25s var(--ease)}
+a.dnl-card-dark:hover{border-color:rgba(201,166,107,0.45);transform:translateY(-2px)}
+.dnl-card-dark .eyebrow{margin-bottom:18px;color:var(--brass-l)}
+.dnl-card-dark h3{font-family:var(--display);font-size:24px;font-weight:500;letter-spacing:-0.005em;line-height:1.18;margin-bottom:14px;color:var(--paper)}
+.dnl-card-dark p{color:rgba(235,240,246,0.7);line-height:1.6;font-size:15px}
+.dnl-card-dark a.brass-link,.dnl-card-dark .brass-link{color:var(--brass-l);font-weight:500}
+
+/* Default light/dark section text styles — auto-color for h3/p/blockquote inside */
+.section.dark h3,.section.dark h4,.cta-section h3,.cta-section h4{color:var(--paper)}
+.section.dark p:not([class]),.cta-section p:not([class]){color:rgba(235,240,246,0.78);line-height:1.75}
+.section.dark .eyebrow,.cta-section .eyebrow{color:var(--brass-l)}
+
+/* Brass inline links */
+.brass-link{color:var(--brass);font-weight:500;text-decoration:none}
+.brass-link:hover{color:var(--brass-d)}
+.section.dark .brass-link{color:var(--brass-l)}
+.section.dark .brass-link:hover{color:var(--brass)}
+
+/* Common grids */
+.dnl-grid-auto{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(20px,2.4vw,32px);margin-top:clamp(28px,3.5vw,48px)}
+.dnl-grid-auto-300{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(20px,2.4vw,32px);margin-top:clamp(28px,3.5vw,48px)}
+.dnl-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,3.5vw,48px);margin-top:clamp(28px,3.5vw,48px)}
+@media (max-width:760px){.dnl-grid-2{grid-template-columns:1fr}}
+
+/* Section-end marker */
+.section-end{text-align:center;margin:clamp(36px,4vw,48px) 0 0;font-family:var(--mono);font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:var(--muted-l)}
+
+/* Generic spacing utilities */
+.mt-l{margin-top:clamp(28px,3.5vw,48px)}
+.mt-m{margin-top:clamp(20px,2.5vw,32px)}
+.mb-m{margin-bottom:clamp(20px,2.5vw,32px)}
+
+/* Editorial dark-lead */
+.lead-dark{font-family:var(--display);font-style:italic;font-size:clamp(18px,1.6vw,22px);line-height:1.55;color:rgba(235,240,246,0.78);max-width:62ch;font-weight:400}
+
+/* ---- Second pass utility classes ---- */
+.t-paper{color:var(--paper)}
+.t-brass{color:var(--brass)}
+.t-brass-d{color:var(--brass-d)}
+.t-muted-7{color:rgba(235,240,246,0.7);line-height:1.7}
+.t-muted-l{color:var(--muted);line-height:1.7}
+
+.sub-h{font-size:28px;margin-top:40px;text-transform:uppercase;letter-spacing:0.005em}
+.sub-h-light{font-family:var(--display);font-size:22px;text-transform:uppercase;color:var(--ink);margin-bottom:12px}
+.sub-h-md-dark{font-family:var(--display);font-size:24px;text-transform:uppercase;color:var(--paper);margin-bottom:12px}
+
+.big-num{font-family:var(--display);font-size:48px;color:var(--brass);font-weight:400;line-height:1;letter-spacing:-0.04em}
+
+.dnl-grid-2t{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:48px}
+@media (max-width:600px){.dnl-grid-2t{grid-template-columns:1fr}}
+
+/* Mobile fix: force all inline grids to wrap on mobile */
+@media (max-width:760px){
+  [style*="grid-template-columns:repeat(auto-fit"]{grid-template-columns:1fr!important}
+  [style*="grid-template-columns:repeat(2"]{grid-template-columns:1fr!important}
+  [style*="grid-template-columns:repeat(3"]{grid-template-columns:1fr!important}
+  [style*="grid-template-columns:80px"]{grid-template-columns:1fr!important}
+  [style*="grid-template-columns:160px"]{grid-template-columns:1fr!important}
+  [style*="grid-template-columns:240px"]{grid-template-columns:1fr!important}
+}
+
+.read-w{margin-top:32px;max-width:62ch}
+
+.mb-12{margin-bottom:12px}.mb-14{margin-bottom:14px}.mb-18{margin-bottom:18px}
+.mt-12{margin-top:12px}
+

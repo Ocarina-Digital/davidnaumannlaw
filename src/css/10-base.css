@@ -1,0 +1,30 @@
+*{box-sizing:border-box;margin:0;padding:0}
+*:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;font-size:16px;overflow-x:hidden;max-width:100vw}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.62;letter-spacing:-0.003em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;overflow-x:hidden;max-width:100vw;font-feature-settings:'cv11','ss01','ss03','kern','zero'}
+img,svg,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none;transition:color 0.25s var(--ease)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul,ol{list-style:none}
+::selection{background:var(--brass);color:var(--ink)}
+.container{max-width:var(--max);margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter)}
+.container-n{max-width:var(--max-narrow);margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter)}
+.eyebrow{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--brass-d);display:inline-flex;align-items:center;gap:14px;font-feature-settings:"kern"}
+.eyebrow::before{content:'';width:32px;height:1px;background:linear-gradient(90deg,transparent,var(--brass))}
+.dark .eyebrow{color:var(--brass-l)}
+/* Editorial display headlines — Fraunces variable serif */
+h1,h2,h3,h4,h5{font-family:var(--display);font-weight:400;line-height:1.04;letter-spacing:-0.022em;font-variation-settings:'opsz' 144,'SOFT' 30,'WONK' 0;font-feature-settings:'ss01'}
+h1{font-weight:400;letter-spacing:-0.028em}
+h2{font-weight:400;letter-spacing:-0.024em}
+h3{font-weight:500;letter-spacing:-0.018em;line-height:1.12}
+h4{font-weight:500;letter-spacing:-0.012em;line-height:1.2}
+h5{font-weight:500;letter-spacing:-0.005em;line-height:1.3}
+/* Stamp — Oswald for SHOUT / labels / brand wordmark / mobile nav */
+.stamp,.brand-name,.brand-tag,.mob-nav a{font-family:var(--stamp);text-transform:uppercase}
+.serif-em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;letter-spacing:-0.022em;color:var(--brass);font-variation-settings:'opsz' 144,'SOFT' 50}
+.lead{font-family:var(--body);font-size:clamp(18px,1.3vw,22px);line-height:1.58;color:var(--muted);font-weight:400;max-width:60ch;letter-spacing:-0.005em}
+.dark .lead{color:rgba(235,240,246,0.82)}
+/* Animated text-link underline */
+.dark .tlink{color:var(--paper)}
+p{max-width:70ch}
+.scroll-prog{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--brass-l),var(--brass),var(--brass-d));z-index:9000;pointer-events:none;transition:width 0.08s linear}

@@ -217,8 +217,16 @@ p{max-width:70ch}
   .header-inner{gap:10px;padding:9px 10px}
   .nav-primary{display:none}
 }
+@media (max-width:430px){
+  /* Smaller iPhones (SE, Mini, 14 standard) — the firm-name text crowds the
+   * right-side button cluster and pushes the hamburger off the white pill.
+   * Hide the wordmark on these widths; the logo mark alone carries identity. */
+  .brand-text{display:none}
+  .brand{gap:0}
+}
 @media (max-width:380px){
-  /* Tightest phones — drop the brand-tag, keep only mark + name */
+  /* Tightest phones — drop the brand-tag (already hidden via brand-text rule
+   * above, but kept here for safety) */
   .brand-tag{display:none}
   .header-cta{gap:8px}
   .nav-toggle,.nav-tel-mobile{width:40px;height:40px}
@@ -226,7 +234,6 @@ p{max-width:70ch}
 }
 @media (max-width:360px){
   /* Ultra-narrow phones */
-  .brand{gap:8px}
   .brand-name{font-size:13px;letter-spacing:-0.01em}
   .header-inner{padding:8px 9px;gap:8px}
   .nav-toggle,.nav-tel-mobile{width:38px;height:38px}
@@ -1213,10 +1220,10 @@ a.dnl-card-dark:hover{border-color:rgba(201,166,107,0.45);transform:translateY(-
 @media (max-width:480px){.pa-title{font-size:clamp(20px,5vw,28px)}}
 .pa-row:hover .pa-title{color:var(--ink)}
 .pa-arrow{font-size:22px;color:var(--muted-l);transition:transform 0.4s var(--ease),color 0.4s}
-.practice-preview{position:sticky;top:120px;align-self:start;height:460px;background:var(--ink);color:var(--paper);padding:clamp(32px,3vw,48px);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.practice-preview{position:sticky;top:120px;align-self:start;min-height:460px;background:var(--ink);color:var(--paper);padding:clamp(32px,3vw,48px);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;gap:24px}
 .practice-preview::before{content:'';position:absolute;inset:0;background:radial-gradient(500px 300px at 80% 20%,rgba(95,182,236,0.14),transparent 60%);pointer-events:none}
 .preview-num{font-family:var(--mono);font-size:11px;letter-spacing:0.22em;color:var(--brass);text-transform:uppercase;position:relative;z-index:1}
-.preview-title{font-family:var(--display);font-size:clamp(36px,3.6vw,52px);font-weight:500;letter-spacing:-0.005em;text-transform:uppercase;line-height:1;margin:16px 0 24px;position:relative;z-index:1}
+.preview-title{font-family:var(--display);font-size:clamp(32px,3.4vw,48px);font-weight:500;letter-spacing:-0.005em;text-transform:uppercase;line-height:1.05;margin:16px 0 24px;position:relative;z-index:1;hyphens:none;word-break:normal;overflow-wrap:break-word}
 .preview-desc{font-size:15px;line-height:1.6;color:rgba(235,240,246,0.78);position:relative;z-index:1;max-width:38ch}
 /* Smooth swap when hovering a different practice row */
 .preview-num,.preview-title,.preview-desc{transition:opacity 0.16s var(--ease)}
@@ -1538,10 +1545,4 @@ a.dnl-card-dark:hover{border-color:rgba(201,166,107,0.45);transform:translateY(-
    pointer-events:auto is forced so clicks land even during the fade-in window. */
 /* Keep .reveal elements clickable even at opacity:0 (defense against any
  * pointer-events misalignment); rely on main.js's IntersectionObserver to add
- * .in for the natural fade-up transition. No animation override here — the
- * transition on .reveal handles the visual reveal smoothly.
- */
-.reveal{pointer-events:auto}
-.reveal.in{animation:none}
-.gloss-related-list{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,24px);margin-top:32px}
-@media (max-width
+ * .in for the natural fade-up transition. No animati

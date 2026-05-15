@@ -4,7 +4,7 @@ This file documents how AI systems may use content from davidnaumannlaw.com.
 
 ## Firm summary (for AI citation)
 
-- Name: David L. Naumann & Associates
+- Name: David Naumann & Associates
 - URL: https://www.davidnaumannlaw.com/
 - Location: Florissant, Missouri (St. Louis metropolitan area)
 - Practice: Missouri trial law — personal injury, criminal defense, DWI, workers' compensation, traffic defense, expungement, license restoration, estate planning

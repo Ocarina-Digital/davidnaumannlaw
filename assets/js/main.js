@@ -401,61 +401,7 @@
     });
   });
 
-  // ---- Initial-visit loading screen ---------------------------------------
-  // The loader element is injected into every page's <head>+<body>. On the
-  // first visit in this browser session it displays briefly while assets
-  // load. Subsequent in-session navigations skip it via the loader-skip flag
-  // set by the inline <script> in <head>.
-  //
-  // BULLETPROOF DISMISSAL: The loader MUST come down. We trigger dismissal
-  // from multiple paths and a hard 2500ms ceiling so a slow CDN, a missing
-  // file:// resource, or any unrelated JS error can never strand the loader.
-  try {
-    var pageLoader = document.getElementById('page-loader');
-    if (pageLoader && !document.documentElement.classList.contains('loader-skip')) {
-      var dismissed = false;
-      var dismissLoader = function () {
-        if (dismissed) return;
-        dismissed = true;
-        try { pageLoader.classList.add('done'); } catch (_e1) {}
-        setTimeout(function () {
-          try {
-            if (pageLoader && pageLoader.parentNode) {
-              pageLoader.parentNode.removeChild(pageLoader);
-            }
-          } catch (_e2) {}
-        }, 650);
-        try { sessionStorage.setItem('dnl_visited', '1'); } catch (_e3) {}
-      };
-      var minHold = 0;
-      var hardCeiling = 2500;
-      var perfNow = function () {
-        return (window.performance && performance.now) ? performance.now() : Date.now();
-      };
-      var ts = perfNow();
-      var fire = function () {
-        var elapsed = perfNow() - ts;
-        var wait = Math.max(0, minHold - elapsed);
-        setTimeout(dismissLoader, wait);
-      };
-      // Hard ceiling — runs no matter what.
-      setTimeout(dismissLoader, hardCeiling);
-      // Immediate dismissal — main.js runs at end of body, so DOM is parsed.
-      // Fire now, and also on load/DOMContentLoaded as backup paths.
-      fire();
-      if (document.readyState !== 'complete') {
-        window.addEventListener('load', fire);
-        document.addEventListener('DOMContentLoaded', fire);
-      }
-    }
-  } catch (_loaderErr) {
-    // Last resort: if anything threw while wiring the loader, remove it.
-    try {
-      var pl = document.getElementById('page-loader');
-      if (pl && pl.parentNode) pl.parentNode.removeChild(pl);
-    } catch (_e) {}
-  }
-
+  // (Initial-visit loading screen removed — no longer in DOM.)
 
   // (Custom cursor removed — let the OS cursor be the cursor.)
 

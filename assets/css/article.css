@@ -32,11 +32,12 @@
 .article-callout{background:var(--paper-2);border-left:3px solid var(--brass);padding:32px 40px;margin:48px 0;border-radius:0}
 .article-callout .label{font-family:var(--mono);font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:var(--brass-d);margin-bottom:12px;display:block}
 .article-callout p{font-size:17px;line-height:1.6;color:var(--ink-2);margin-bottom:0}
-.article-disclaimer{font-family:var(--mono);font-size:13px;color:var(--muted);margin-top:48px;padding-top:24px;border-top:1px solid var(--rule);font-style:italic;line-height:1.65;letter-spacing:0.005em}
-.article-disclaimer strong{font-style:normal;color:var(--ink-2);font-weight:600}
+/* Fine-print legal disclaimer at end of every article — sits inside
+ * .container so its width/alignment match the article body, but rendered
+ * smaller and quieter to read as the boilerplate it is. */
+.article-disclaimer{font-family:var(--body);font-size:11.5px;color:var(--muted);margin:56px 0 0;padding-top:20px;border-top:1px solid var(--rule);line-height:1.55;letter-spacing:0.01em;font-weight:400;max-width:none}
+.article-disclaimer strong{color:var(--ink-2);font-weight:600}
 .article-disclaimer a{color:var(--brass-d);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
-.article-foot{padding:64px 0;background:var(--paper-2);border-top:1px solid var(--rule)}
-.article-foot .container{max-width:780px}
-.article-foot h3{font-family:var(--mono);font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:var(--brass-d);margin-bottom:32px;font-weight:500}
-.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-@media (max-width:600px){.related-grid{grid-template-columns:1fr}}
+/* Override the article-body p first-letter drop-cap defensively. */
+.article-disclaimer::first-letter{font-family:inherit;font-size:inherit;float:none;margin:0;color:inherit}
+.article-foot{padding:64px 0;background:var(--pa

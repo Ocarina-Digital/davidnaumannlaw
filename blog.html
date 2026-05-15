@@ -95,27 +95,15 @@
 .blog-cats a.active .cat-count,.blog-cats a:hover .cat-count{color:inherit}
 .blog-card{transition:opacity 0.3s var(--ease),transform 0.3s var(--ease)}
 </style>
-<style id="page-loader-css">
-.page-loader{position:fixed;inset:0;z-index:99999;background:#0f1d33;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:28px;opacity:1;pointer-events:none;transition:opacity 0.55s cubic-bezier(0.4,0,0.2,1)}
-.page-loader.done{opacity:0;pointer-events:none}
-.page-loader-logo{width:260px;height:auto;opacity:0;transform:translateY(8px);animation:plLogoIn 0.7s cubic-bezier(0.2,0.7,0.2,1) 0.05s forwards}
-.page-loader-bar{width:260px;height:1px;background:rgba(255,255,255,0.08);position:relative;overflow:hidden;opacity:0;animation:plLogoIn 0.5s ease 0.35s forwards}
-.page-loader-bar::after{content:'';position:absolute;inset:0;background:#c9a66b;transform:scaleX(0);transform-origin:left;animation:plBar 1.4s cubic-bezier(0.4,0,0.2,1) 0.45s forwards}
-@keyframes plLogoIn{to{opacity:1;transform:translateY(0)}}
-@keyframes plBar{to{transform:scaleX(1)}}
-html.loader-skip .page-loader{display:none!important}
-@media (prefers-reduced-motion:reduce){.page-loader-logo,.page-loader-bar{animation:none;opacity:1;transform:none}.page-loader-bar::after{animation:none;transform:scaleX(1)}}
-</style>
-<script>(function(){try{if(sessionStorage.getItem('dnl_visited')){document.documentElement.classList.add('loader-skip')}else{sessionStorage.setItem('dnl_visited','1')}}catch(e){}})();</script>
 </head>
 <body>
-<div class="page-loader" id="page-loader" aria-hidden="true"><img src="assets/img/logo-color.webp" alt="" class="page-loader-logo" width="260" height="260" decoding="async" fetchpriority="high" aria-hidden="true"><div class="page-loader-bar"></div></div>
+</div>
 
 <a class="skip" href="#main">Skip to content</a>
 <div class="scroll-prog" id="scroll-prog" aria-hidden="true"></div>
 
 <header class="site-header" id="hdr"><div class="header-inner">
-    <a class="brand" href="index.html"><span class="brand-mark"><img src="assets/img/mark-brass.webp" alt="" loading="eager" decoding="async" width="64" height="64" aria-hidden="true"></span><span class="brand-text"><span class="brand-name">David L. Naumann &amp; Associates</span><span class="brand-tag">Attorneys at Law</span></span></a><nav class="nav-primary" aria-label="Primary"><a href="index.html">Home</a><a href="about.html">About</a><a href="practice-areas.html">Practice</a><a href="results.html">Results</a><a href="blog.html" class="active">Articles</a><a href="faq.html">FAQ</a><a href="glossary.html">Glossary</a><a href="contact.html">Contact</a></nav>
+    <a class="brand" href="index.html"><span class="brand-mark"><img src="assets/img/mark-brass.webp" alt="" loading="eager" decoding="async" width="64" height="64" aria-hidden="true"></span><span class="brand-text"><span class="brand-name">David Naumann &amp; Associates</span><span class="brand-tag">Attorneys at Law</span></span></a><nav class="nav-primary" aria-label="Primary"><a href="index.html">Home</a><a href="about.html">About</a><a href="practice-areas.html">Practice</a><a href="results.html">Results</a><a href="blog.html" class="active">Articles</a><a href="faq.html">FAQ</a><a href="glossary.html">Glossary</a><a href="contact.html">Contact</a></nav>
     <div class="header-cta"><button type="button" class="nav-search" aria-label="Open search" data-search-open><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></button><a href="tel:+13148319350" class="header-tel" aria-label="Call David Naumann and Associates at (314) 831-9350">
         <span class="header-tel-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
         <span class="header-tel-text"><span class="header-tel-eb">Free Consultation</span><span class="header-tel-num">(314) 831-9350</span></span>
@@ -156,7 +144,7 @@ html.loader-skip .page-loader{display:none!important}
     <nav class="blog-cats reveal" aria-label="Filter articles by category">
       <a href="#all" class="active" data-cat="all">All Topics <span class="cat-count" data-count-all></span></a>
       <a href="#personal-injury" data-cat="personal-injury">Personal Injury <span class="cat-count" data-count-personal-injury></span></a>
-      <a href="#workers-comp" data-cat="workers-comp">Workers' Comp <span class="cat-count" data-count-workers-comp></span></a>
+      <a href="#workers-comp" data-cat="workers-comp">Workers&rsquo; Comp <span class="cat-count" data-count-workers-comp></span></a>
       <a href="#dwi" data-cat="dwi">DWI <span class="cat-count" data-count-dwi></span></a>
       <a href="#criminal" data-cat="criminal">Criminal <span class="cat-count" data-count-criminal></span></a>
       <a href="#traffic" data-cat="traffic">Traffic <span class="cat-count" data-count-traffic></span></a>
@@ -196,8 +184,8 @@ html.loader-skip .page-loader{display:none!important}
       <a href="blog/cdl-dwi-consequences-missouri.html" class="blog-card reveal" data-cat="dwi"><div class="blog-meta"><span class="tag">DWI</span><span class="sep"></span><span>May 8, 2026</span></div><h3>CDL Holders and DWI in Missouri</h3><p>Why even an off-duty arrest in your personal vehicle can end a commercial driving career — federal lifetime ban under 49 CFR Part 383, .04 BAC on duty.</p></a>
       <a href="blog/dwi-defense-strategies-missouri.html" class="blog-card reveal" data-cat="dwi"><div class="blog-meta"><span class="tag">DWI</span><span class="sep"></span><span>May 8, 2026</span></div><h3>Common Defenses to a Missouri DWI Charge</h3><p>The defenses that actually move cases — probable cause for the stop, FST reliability, breath device calibration, the 15-minute observation, and rising BAC.</p></a>
       <a href="blog/six-types-personal-injury-cases-missouri.html" class="blog-card reveal" data-cat="personal-injury"><div class="blog-meta"><span class="tag">Personal Injury</span><span class="sep"></span><span>May 7, 2026</span></div><h3>Six Common Types of Personal Injury Cases in Missouri</h3><p>Auto, premises, workplace, wrongful death, dog bites, products — the six categories of Missouri injury law and what each requires.</p></a>
-      <a href="blog/missouri-workers-compensation-rights.html" class="blog-card reveal" data-cat="workers-comp"><div class="blog-meta"><span class="tag">Workers' Comp</span><span class="sep"></span><span>May 7, 2026</span></div><h3>Missouri Workers' Compensation: Know Your Rights</h3><p>The eight rights every injured Missouri worker should know — notice, medical care, TTD, permanent disability, the Second Injury Fund, and settlement.</p></a>
-      <a href="blog/recover-without-destroying-workers-comp-case.html" class="blog-card reveal" data-cat="workers-comp"><div class="blog-meta"><span class="tag">Workers' Comp</span><span class="sep"></span><span>May 7, 2026</span></div><h3>How to Recover Without Destroying Your Workers' Comp Case</h3><p>What you do during recovery matters enormously to your case. The eight rules — medical compliance, work restrictions, surveillance, and settlement.</p></a>
+      <a href="blog/missouri-workers-compensation-rights.html" class="blog-card reveal" data-cat="workers-comp"><div class="blog-meta"><span class="tag">Workers&rsquo; Comp</span><span class="sep"></span><span>May 7, 2026</span></div><h3>Missouri Workers&rsquo; Compensation: Know Your Rights</h3><p>The eight rights every injured Missouri worker should know — notice, medical care, TTD, permanent disability, the Second Injury Fund, and settlement.</p></a>
+      <a href="blog/recover-without-destroying-workers-comp-case.html" class="blog-card reveal" data-cat="workers-comp"><div class="blog-meta"><span class="tag">Workers&rsquo; Comp</span><span class="sep"></span><span>May 7, 2026</span></div><h3>How to Recover Without Destroying Your Workers&rsquo; Comp Case</h3><p>What you do during recovery matters enormously to your case. The eight rules — medical compliance, work restrictions, surveillance, and settlement.</p></a>
       <a href="blog/charged-with-dui-dwi-missouri.html" class="blog-card reveal" data-cat="dwi"><div class="blog-meta"><span class="tag">DWI</span><span class="sep"></span><span>May 7, 2026</span></div><h3>Charged With a DUI or DWI in Missouri? Here's What You Need to Know</h3><p>The two-track system, the 15-day administrative deadline, what to say at the stop, common defenses, and how to act in the days after arrest.</p></a>
       <a href="blog/drug-possession-defenses-missouri.html" class="blog-card reveal" data-cat="criminal"><div class="blog-meta"><span class="tag">Criminal</span><span class="sep"></span><span>May 7, 2026</span></div><h3>Possible Defenses to Drug Possession Charges in Missouri</h3><p>The most-common defenses to Missouri drug possession charges — Fourth Amendment suppression, lack of knowing possession, lab issues, prescription defenses, and Drug Treatment Court.</p></a>
       <a href="blog/domestic-violence-charges-missouri.html" class="blog-card reveal" data-cat="criminal"><div class="blog-meta"><span class="tag">Criminal</span><span class="sep"></span><span>May 7, 2026</span></div><h3>An Overview of Domestic Violence Crime in Missouri</h3><p>Missouri's domestic-violence framework — criminal degrees, the parallel order of protection, federal firearm consequences, and the defenses that work.</p></a>
@@ -242,7 +230,7 @@ html.loader-skip .page-loader{display:none!important}
   <div class="container">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="index.html"><span class="brand-mark"><img src="assets/img/mark-brass.webp" alt="" loading="lazy" decoding="async" width="64" height="64" aria-hidden="true"></span><span class="brand-text"><span class="brand-name">David L. Naumann &amp; Associates</span></span></a>
+        <a class="brand" href="index.html"><span class="brand-mark"><img src="assets/img/mark-brass.webp" alt="" loading="lazy" decoding="async" width="64" height="64" aria-hidden="true"></span><span class="brand-text"><span class="brand-name">David Naumann &amp; Associates</span></span></a>
         <p class="foot-tag">Counsel that earned its reputation the only way that matters &mdash; case by case, client by client.</p>
         <a href="tel:+13148319350" class="foot-brand-cta"><span class="foot-brand-cta-eb">Free Consultation</span><span class="foot-brand-cta-num">(314) 831-9350</span></a>
       </div>
@@ -521,10 +509,6 @@ html.loader-skip .page-loader{display:none!important}
 (function(){
   function nuke(){
     try{
-      var pl=document.getElementById('page-loader');
-      if(pl&&pl.parentNode){pl.parentNode.removeChild(pl);}
-    }catch(e){}
-    try{
       var revs=document.querySelectorAll('.reveal, .reveal-stagger');
       for(var i=0;i<revs.length;i++){
         revs[i].classList.add('in');
@@ -552,7 +536,6 @@ html.loader-skip .page-loader{display:none!important}
   setTimeout(nuke,50);
   setTimeout(nuke,250);
 })();</script>
-<script>/* Emergency loader kill — fires aggressively to defeat file:// loader-skip limitations */
-(function(){function k(){try{var p=document.getElementById('page-loader');if(p){p.style.opacity='0';p.style.pointerEvents='none';if(p.parentNode)p.parentNode.removeChild(p);}try{sessionStorage.setItem('dnl_visited','1');}catch(e){}}catch(e){}}if(document.readyState!=='loading'){k();}else{document.addEventListener('DOMContentLoaded',k);}setTimeout(k,300);setTimeout(k,1200);})();</script>
 </body>
 </html>
+                                                                                                                                          

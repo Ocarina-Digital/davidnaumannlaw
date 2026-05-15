@@ -4,7 +4,7 @@ Ready-to-submit content for five high-value directory / authority profiles. Firm
 
 **Verified firm facts used in this packet (all sourced from the live site):**
 
-- **Name:** David Naumann & Associates (often "David L. Naumann & Associates · Attorneys at Law")
+- **Name:** David Naumann & Associates (often "David Naumann & Associates · Attorneys at Law")
 - **Founder / managing attorney:** David L. Naumann
 - **Address:** 580 N. U.S. Highway 67, Suite 4, Florissant, MO 63031
 - **Phone:** (314) 831-9350

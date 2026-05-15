@@ -158,21 +158,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
 <link rel="stylesheet" href="../assets/css/styles.css">
 <link rel="stylesheet" href="../assets/css/article.css">
-<style id="page-loader-css">
-.page-loader{position:fixed;inset:0;z-index:99999;background:#0f1d33;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:28px;opacity:1;pointer-events:none;transition:opacity 0.55s cubic-bezier(0.4,0,0.2,1)}
-.page-loader.done{opacity:0;pointer-events:none}
-.page-loader-logo{width:260px;height:auto;opacity:0;transform:translateY(8px);animation:plLogoIn 0.7s cubic-bezier(0.2,0.7,0.2,1) 0.05s forwards}
-.page-loader-bar{width:260px;height:1px;background:rgba(255,255,255,0.08);position:relative;overflow:hidden;opacity:0;animation:plLogoIn 0.5s ease 0.35s forwards}
-.page-loader-bar::after{content:'';position:absolute;inset:0;background:#c9a66b;transform:scaleX(0);transform-origin:left;animation:plBar 1.4s cubic-bezier(0.4,0,0.2,1) 0.45s forwards}
-@keyframes plLogoIn{to{opacity:1;transform:translateY(0)}}
-@keyframes plBar{to{transform:scaleX(1)}}
-html.loader-skip .page-loader{display:none!important}
-@media (prefers-reduced-motion:reduce){.page-loader-logo,.page-loader-bar{animation:none;opacity:1;transform:none}.page-loader-bar::after{animation:none;transform:scaleX(1)}}
-</style>
-<script>(function(){try{if(sessionStorage.getItem('dnl_visited')){document.documentElement.classList.add('loader-skip')}else{sessionStorage.setItem('dnl_visited','1')}}catch(e){}})();</script>
 </head>
 <body>
-<div class="page-loader" id="page-loader" aria-hidden="true"><img src="../assets/img/logo-color.webp" alt="" class="page-loader-logo" width="260" height="260" decoding="async" fetchpriority="high" aria-hidden="true"><div class="page-loader-bar"></div></div>
+</div>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header" id="hdr"><div class="header-inner">
     <a class="brand" href="../index.html"><span class="brand-mark"><img src="../assets/img/mark-brass.webp" alt="" loading="eager" decoding="async" width="64" height="64" aria-hidden="true"></span><span class="brand-text"><span class="brand-name">David Naumann &amp; Associates</span><span class="brand-tag">Attorneys at Law</span></span></a>
@@ -385,7 +373,7 @@ html.loader-skip .page-loader{display:none!important}
   <div class="container">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="../index.html"><span class="brand-mark"><img src="../assets/img/mark-brass.webp" alt="" loading="lazy" decoding="async" width="64" height="64" aria-hidden="true"></span><span class="brand-text"><span class="brand-name">David L. Naumann &amp; Associates</span></span></a>
+        <a class="brand" href="../index.html"><span class="brand-mark"><img src="../assets/img/mark-brass.webp" alt="" loading="lazy" decoding="async" width="64" height="64" aria-hidden="true"></span><span class="brand-text"><span class="brand-name">David Naumann &amp; Associates</span></span></a>
         <p class="foot-tag">Counsel that earned its reputation the only way that matters &mdash; case by case, client by client.</p>
         <a href="tel:+13148319350" class="foot-brand-cta"><span class="foot-brand-cta-eb">Free Consultation</span><span class="foot-brand-cta-num">(314) 831-9350</span></a>
       </div>
@@ -596,7 +584,5 @@ html.loader-skip .page-loader{display:none!important}
     });
   }
 })();</script>
-<script>/* Emergency loader kill — fires aggressively to defeat file:// loader-skip limitations */
-(function(){function k(){try{var p=document.getElementById('page-loader');if(p){p.style.opacity='0';p.style.pointerEvents='none';if(p.parentNode)p.parentNode.removeChild(p);}try{sessionStorage.setItem('dnl_visited','1');}catch(e){}}catch(e){}}if(document.readyState!=='loading'){k();}else{document.addEventListener('DOMContentLoaded',k);}setTimeout(k,300);setTimeout(k,1200);})();</script>
 </body>
 </html>

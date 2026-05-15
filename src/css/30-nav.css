@@ -94,8 +94,16 @@
   .header-inner{gap:10px;padding:9px 10px}
   .nav-primary{display:none}
 }
+@media (max-width:430px){
+  /* Smaller iPhones (SE, Mini, 14 standard) — the firm-name text crowds the
+   * right-side button cluster and pushes the hamburger off the white pill.
+   * Hide the wordmark on these widths; the logo mark alone carries identity. */
+  .brand-text{display:none}
+  .brand{gap:0}
+}
 @media (max-width:380px){
-  /* Tightest phones — drop the brand-tag, keep only mark + name */
+  /* Tightest phones — drop the brand-tag (already hidden via brand-text rule
+   * above, but kept here for safety) */
   .brand-tag{display:none}
   .header-cta{gap:8px}
   .nav-toggle,.nav-tel-mobile{width:40px;height:40px}
@@ -103,7 +111,6 @@
 }
 @media (max-width:360px){
   /* Ultra-narrow phones */
-  .brand{gap:8px}
   .brand-name{font-size:13px;letter-spacing:-0.01em}
   .header-inner{padding:8px 9px;gap:8px}
   .nav-toggle,.nav-tel-mobile{width:38px;height:38px}
@@ -187,10 +194,4 @@
   .header-cta{gap:8px}
 }
 @media (max-width:380px){
-  .header-inner{padding:8px 13px 8px 9px}
-  .site-header.scrolled .header-inner{padding:7px 13px 7px 9px}
-  .header-cta{gap:6px}
-  .nav-toggle,.nav-tel-mobile{width:40px;height:40px}
-  .nav-search{width:36px;height:36px}
-}
-@media (
+  .header-inner{padding:8px 1

@@ -80,10 +80,10 @@
 @media (max-width:480px){.pa-title{font-size:clamp(20px,5vw,28px)}}
 .pa-row:hover .pa-title{color:var(--ink)}
 .pa-arrow{font-size:22px;color:var(--muted-l);transition:transform 0.4s var(--ease),color 0.4s}
-.practice-preview{position:sticky;top:120px;align-self:start;height:460px;background:var(--ink);color:var(--paper);padding:clamp(32px,3vw,48px);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.practice-preview{position:sticky;top:120px;align-self:start;min-height:460px;background:var(--ink);color:var(--paper);padding:clamp(32px,3vw,48px);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;gap:24px}
 .practice-preview::before{content:'';position:absolute;inset:0;background:radial-gradient(500px 300px at 80% 20%,rgba(95,182,236,0.14),transparent 60%);pointer-events:none}
 .preview-num{font-family:var(--mono);font-size:11px;letter-spacing:0.22em;color:var(--brass);text-transform:uppercase;position:relative;z-index:1}
-.preview-title{font-family:var(--display);font-size:clamp(36px,3.6vw,52px);font-weight:500;letter-spacing:-0.005em;text-transform:uppercase;line-height:1;margin:16px 0 24px;position:relative;z-index:1}
+.preview-title{font-family:var(--display);font-size:clamp(32px,3.4vw,48px);font-weight:500;letter-spacing:-0.005em;text-transform:uppercase;line-height:1.05;margin:16px 0 24px;position:relative;z-index:1;hyphens:none;word-break:normal;overflow-wrap:break-word}
 .preview-desc{font-size:15px;line-height:1.6;color:rgba(235,240,246,0.78);position:relative;z-index:1;max-width:38ch}
 /* Smooth swap when hovering a different practice row */
 .preview-num,.preview-title,.preview-desc{transition:opacity 0.16s var(--ease)}
@@ -192,7 +192,4 @@
 /* Tighten hero height so the wordmark + phone pill + H1 fit above the fold
  * on a typical phone (812px viewport iPhone, 800px Android).
  */
-.hero{min-height:auto;padding:clamp(110px,13vh,140px) 0 clamp(56px,7vh,80px)}
-@media (min-width:1024px){
-  .hero{min-height:88vh}
-}
+.hero{min-height:auto;padding:clamp(110px,13vh,140px) 0 clam

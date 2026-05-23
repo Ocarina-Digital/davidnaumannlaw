@@ -155,8 +155,7 @@ p{max-width:70ch}
 .brand-tag{font-family:var(--mono);font-size:9.5px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:var(--brass-d);line-height:1;display:block}
 /* Primary nav on paper — navy labels with vertical hairline between each link */
 .nav-primary{display:flex;align-items:center;justify-content:center;gap:0;position:relative;flex-wrap:nowrap;min-width:0}
-.nav-primary a{position:relative;padding:8px clamp(9px,1.05vw,16px);font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-2);text-decoration:none;transition:color 0.25s var(--ease);border-right:1px solid rgba(15,29,51,0.16);white-space:nowrap;line-height:1}
-.nav-primary a:last-child{border-right:none}
+.nav-primary a{position:relative;padding:8px clamp(9px,1.05vw,16px);font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-2);text-decoration:none;transition:color 0.25s var(--ease);white-space:nowrap;line-height:1}
 .nav-primary a:hover{color:var(--ink)}
 .nav-primary a.active{color:var(--ink)}
 .nav-primary a::after{content:"";position:absolute;left:50%;right:auto;bottom:-2px;width:0;height:1.5px;background:var(--brass);transform:translateX(-50%);transition:width 0.3s var(--ease),background 0.3s var(--ease);border-radius:1px}
@@ -664,6 +663,18 @@ a:hover .cta-arrow,button:hover .cta-arrow{transform:translateX(4px)}
 .foot-brand-cta:hover{background:rgba(95,182,236,0.14);border-color:rgba(95,182,236,0.40);transform:translateY(-1px)}
 .foot-brand-cta-eb{font-family:var(--mono);font-size:9.5px;letter-spacing:0.20em;text-transform:uppercase;color:var(--brass);font-weight:600}
 .foot-brand-cta-num{font-family:var(--body);font-size:14.5px;font-weight:700;color:var(--paper);letter-spacing:-0.005em}
+
+/* Google review CTA — sits in .foot-brand under the phone CTA. Modern, quiet,
+ * uses the multi-color Google "G" for instant platform recognition. */
+.foot-google-review{display:inline-flex;align-items:center;gap:14px;margin-top:10px;padding:12px 18px 12px 14px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.10);border-radius:100px;text-decoration:none;color:var(--paper);transition:background 0.25s,border-color 0.25s,transform 0.25s;align-self:flex-start}
+.foot-google-review:hover{background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.20);transform:translateY(-1px)}
+.foot-google-review .g-mark{display:inline-flex;width:28px;height:28px;border-radius:50%;background:#fff;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 2px 6px -2px rgba(0,0,0,0.30)}
+.foot-google-review .g-mark svg{width:16px;height:16px;display:block}
+.foot-google-text{display:flex;flex-direction:column;line-height:1.1;gap:2px}
+.foot-google-eb{font-family:var(--mono);font-size:9.5px;letter-spacing:0.20em;text-transform:uppercase;color:var(--brass);font-weight:600}
+.foot-google-main{font-family:var(--body);font-size:13.5px;font-weight:500;color:var(--paper);letter-spacing:-0.005em}
+.foot-google-arrow{font-family:var(--body);font-size:14px;color:var(--brass-l);transition:transform 0.25s var(--ease);margin-left:4px}
+.foot-google-review:hover .foot-google-arrow{transform:translateX(3px)}
 .foot-sub{padding-left:14px !important;font-size:12.5px !important;color:rgba(235,240,246,0.55) !important;position:relative}
 .foot-sub::before{content:'';position:absolute;left:0;top:50%;width:6px;height:1px;background:rgba(255,255,255,0.18);transform:translateY(-50%)}
 .foot-sub:hover{color:var(--brass-l) !important}
@@ -777,11 +788,34 @@ a.dnl-card-dark:hover{border-color:rgba(201,166,107,0.45);transform:translateY(-
    Site search — icon button in masthead + modal overlay
    ============================================================ */
 
-/* Icon button — sits in .header-cta next to the phone CTA */
-.nav-search{display:inline-flex;width:42px;height:42px;border-radius:50%;border:1px solid rgba(15,29,51,0.14);background:transparent;color:var(--ink);align-items:center;justify-content:center;cursor:pointer;transition:border-color 0.25s var(--ease),background 0.25s var(--ease),color 0.25s var(--ease),transform 0.25s var(--ease);flex-shrink:0;padding:0}
-.nav-search:hover,.nav-search:focus-visible{border-color:var(--ink);background:var(--ink);color:var(--paper);transform:translateY(-1px);outline:none}
+/* Icon button — sits in .header-cta next to the phone CTA. Solid ink chip at
+ * rest with a white magnifier; on hover the chip flips to white with an ink
+ * magnifier so the affordance is unmistakable. */
+.nav-search{display:inline-flex;width:42px;height:42px;border-radius:50%;border:1px solid var(--ink);background:var(--ink);color:#fff;align-items:center;justify-content:center;cursor:pointer;transition:border-color 0.25s var(--ease),background 0.25s var(--ease),color 0.25s var(--ease),transform 0.25s var(--ease);flex-shrink:0;padding:0}
+.nav-search:hover,.nav-search:focus-visible{background:#fff;border-color:var(--ink);color:var(--ink);transform:translateY(-1px);outline:none;box-shadow:0 6px 16px -6px rgba(15,29,51,0.25)}
 .nav-search svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
 @media (max-width:560px){.nav-search{width:40px;height:40px}.nav-search svg{width:15px;height:15px}}
+
+/* Social + Maps icon buttons — sit next to .nav-search inside .header-cta.
+ * Each one isolates itself in its own stacking context so neighboring
+ * box-shadows can't bleed across the cluster and create the appearance of
+ * faint lines on the header pill. */
+.nav-social,.nav-maps{position:relative;z-index:1;isolation:isolate;overflow:hidden}
+
+/* Facebook — solid blue chip. Shadow only on hover so the rest-state cluster
+ * stays visually clean. */
+.nav-social{display:inline-flex;width:42px;height:42px;border-radius:50%;border:1px solid #1877F2;background:#1877F2;color:#fff;align-items:center;justify-content:center;text-decoration:none;transition:background 0.25s var(--ease),border-color 0.25s var(--ease),transform 0.25s var(--ease),box-shadow 0.3s var(--ease);flex-shrink:0;padding:0}
+.nav-social:hover,.nav-social:focus-visible{background:#166FE5;border-color:#166FE5;transform:translateY(-1px);outline:none;box-shadow:0 8px 20px -6px rgba(24,119,242,0.45)}
+.nav-social svg{width:18px;height:18px;display:block;flex-shrink:0}
+@media (max-width:560px){.nav-social{width:40px;height:40px}.nav-social svg{width:17px;height:17px}}
+@media (max-width:430px){.nav-social{display:none}}
+
+/* Maps — outlined chip with brass pin. Fills with brand ink on hover. */
+.nav-maps{display:inline-flex;width:42px;height:42px;border-radius:50%;border:1px solid rgba(15,29,51,0.14);background:transparent;color:var(--brass-d);align-items:center;justify-content:center;text-decoration:none;transition:background 0.25s var(--ease),border-color 0.25s var(--ease),color 0.25s var(--ease),transform 0.25s var(--ease);flex-shrink:0;padding:0}
+.nav-maps:hover,.nav-maps:focus-visible{background:var(--ink);border-color:var(--ink);color:#fff;transform:translateY(-1px);outline:none;box-shadow:0 6px 16px -6px rgba(15,29,51,0.25)}
+.nav-maps svg{width:17px;height:17px;display:block;flex-shrink:0}
+@media (max-width:560px){.nav-maps{width:40px;height:40px}.nav-maps svg{width:16px;height:16px}}
+@media (max-width:430px){.nav-maps{display:none}}
 
 /* Modal overlay — full-screen with backdrop blur */
 .search-modal{position:fixed;inset:0;z-index:300;background:rgba(15,29,51,0.55);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);display:flex;align-items:flex-start;justify-content:center;padding:14vh var(--gutter) 0;opacity:0;pointer-events:none;transition:opacity 0.28s var(--ease)}
@@ -1532,17 +1566,4 @@ a.dnl-card-dark:hover{border-color:rgba(201,166,107,0.45);transform:translateY(-
 .pi-range-label{font-family:var(--mono);font-size:10.5px;letter-spacing:0.20em;text-transform:uppercase;color:var(--brass-d);font-weight:700;margin-bottom:10px}
 .pi-range-amt{font-family:var(--display);font-size:clamp(28px,3vw,38px);font-weight:500;letter-spacing:-0.012em;color:var(--ink);line-height:1.05;margin-bottom:12px;font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
 .pi-range-note{font-size:13.5px;line-height:1.55;color:var(--muted)}
-.pi-disclaimer{margin-top:24px;padding:16px 20px;background:var(--paper-2);border-radius:6px;font-size:12px;line-height:1.55;color:var(--muted-l);font-style:italic;max-width:none}
-.pi-disclaimer em{color:var(--ink-2);font-style:italic}
-
-/* === 90-utilities.css === */
-/* === Safety nets — added in click-bug fix === */
-/* Hide draft case-study tiles entirely until David flips the class. */
-.case-study-pending{display:none !important}
-
-/* Fallback for .reveal — if main.js fails or IntersectionObserver never fires,
-   the elements still appear after 500ms so users can read and click content.
-   pointer-events:auto is forced so clicks land even during the fade-in window. */
-/* Keep .reveal elements clickable even at opacity:0 (defense against any
- * pointer-events misalignment); rely on main.js's IntersectionObserver to add
- * .in for the natural fade-up transition. No animati
+.pi-disclaimer{margin-top:24px;padding:16px 20px;background:var(--paper-2);border-radius:6px;font-size:12p

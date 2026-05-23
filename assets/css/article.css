@@ -40,4 +40,8 @@
 .article-disclaimer a{color:var(--brass-d);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
 /* Override the article-body p first-letter drop-cap defensively. */
 .article-disclaimer::first-letter{font-family:inherit;font-size:inherit;float:none;margin:0;color:inherit}
-.article-foot{padding:64px 0;background:var(--pa
+.article-foot{padding:64px 0;background:var(--paper-2);border-top:1px solid var(--rule)}
+.article-foot .container{max-width:780px}
+.article-foot h3{font-family:var(--mono);font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:var(--brass-d);margin-bottom:32px;font-weight:500}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media (max-width:600px){.related-grid{grid-template-columns:1fr}}

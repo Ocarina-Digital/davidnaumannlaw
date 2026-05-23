@@ -32,8 +32,7 @@
 .brand-tag{font-family:var(--mono);font-size:9.5px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:var(--brass-d);line-height:1;display:block}
 /* Primary nav on paper — navy labels with vertical hairline between each link */
 .nav-primary{display:flex;align-items:center;justify-content:center;gap:0;position:relative;flex-wrap:nowrap;min-width:0}
-.nav-primary a{position:relative;padding:8px clamp(9px,1.05vw,16px);font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-2);text-decoration:none;transition:color 0.25s var(--ease);border-right:1px solid rgba(15,29,51,0.16);white-space:nowrap;line-height:1}
-.nav-primary a:last-child{border-right:none}
+.nav-primary a{position:relative;padding:8px clamp(9px,1.05vw,16px);font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-2);text-decoration:none;transition:color 0.25s var(--ease);white-space:nowrap;line-height:1}
 .nav-primary a:hover{color:var(--ink)}
 .nav-primary a.active{color:var(--ink)}
 .nav-primary a::after{content:"";position:absolute;left:50%;right:auto;bottom:-2px;width:0;height:1.5px;background:var(--brass);transform:translateX(-50%);transition:width 0.3s var(--ease),background 0.3s var(--ease);border-radius:1px}
@@ -116,6 +115,27 @@
   .nav-toggle,.nav-tel-mobile{width:38px;height:38px}
 }
 
+/* Social + Maps icon buttons — sit next to .nav-search inside .header-cta.
+ * Each one isolates itself in its own stacking context so neighboring
+ * box-shadows can't bleed across the cluster and create the appearance of
+ * faint lines on the header pill. */
+.nav-social,.nav-maps{position:relative;z-index:1;isolation:isolate;overflow:hidden}
+
+/* Facebook — solid blue chip. Shadow only on hover so the rest-state cluster
+ * stays visually clean. */
+.nav-social{display:inline-flex;width:42px;height:42px;border-radius:50%;border:1px solid #1877F2;background:#1877F2;color:#fff;align-items:center;justify-content:center;text-decoration:none;transition:background 0.25s var(--ease),border-color 0.25s var(--ease),transform 0.25s var(--ease),box-shadow 0.3s var(--ease);flex-shrink:0;padding:0}
+.nav-social:hover,.nav-social:focus-visible{background:#166FE5;border-color:#166FE5;transform:translateY(-1px);outline:none;box-shadow:0 8px 20px -6px rgba(24,119,242,0.45)}
+.nav-social svg{width:18px;height:18px;display:block;flex-shrink:0}
+@media (max-width:560px){.nav-social{width:40px;height:40px}.nav-social svg{width:17px;height:17px}}
+@media (max-width:430px){.nav-social{display:none}}
+
+/* Maps — outlined chip with brass pin. Fills with brand ink on hover. */
+.nav-maps{display:inline-flex;width:42px;height:42px;border-radius:50%;border:1px solid rgba(15,29,51,0.14);background:transparent;color:var(--brass-d);align-items:center;justify-content:center;text-decoration:none;transition:background 0.25s var(--ease),border-color 0.25s var(--ease),color 0.25s var(--ease),transform 0.25s var(--ease);flex-shrink:0;padding:0}
+.nav-maps:hover,.nav-maps:focus-visible{background:var(--ink);border-color:var(--ink);color:#fff;transform:translateY(-1px);outline:none;box-shadow:0 6px 16px -6px rgba(15,29,51,0.25)}
+.nav-maps svg{width:17px;height:17px;display:block;flex-shrink:0}
+@media (max-width:560px){.nav-maps{width:40px;height:40px}.nav-maps svg{width:16px;height:16px}}
+@media (max-width:430px){.nav-maps{display:none}}
+
 /* ============================================================
    Mobile drawer — match the new warm dark masthead palette
    ============================================================ */
@@ -178,20 +198,4 @@
 }
 
 /* === MOBILE MASTHEAD RIGHT-EDGE BREATHING ROOM ===
- * On phones, the hamburger button sits too close to the curved bubble
- * edge — the rounded pill terminates near the hamburger's right border,
- * which reads as "the button is being clipped." Add extra right-side
- * padding inside the bubble so all three right-side controls have a
- * clear margin from the curve.
- */
-@media (max-width:560px){
-  .header-inner{padding:9px 16px 9px 12px}
-  .site-header.scrolled .header-inner{padding:8px 16px 8px 12px}
-}
-@media (max-width:480px){
-  .header-inner{padding:9px 14px 9px 10px;gap:10px}
-  .site-header.scrolled .header-inner{padding:8px 14px 8px 10px}
-  .header-cta{gap:8px}
-}
-@media (max-width:380px){
-  .header-inner{padding:8px 1
+ * On phones, the hamburger button sits too close to the curved bubb

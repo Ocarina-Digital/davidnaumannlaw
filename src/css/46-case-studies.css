@@ -89,6 +89,18 @@ a:hover .cta-arrow,button:hover .cta-arrow{transform:translateX(4px)}
 .foot-brand-cta:hover{background:rgba(95,182,236,0.14);border-color:rgba(95,182,236,0.40);transform:translateY(-1px)}
 .foot-brand-cta-eb{font-family:var(--mono);font-size:9.5px;letter-spacing:0.20em;text-transform:uppercase;color:var(--brass);font-weight:600}
 .foot-brand-cta-num{font-family:var(--body);font-size:14.5px;font-weight:700;color:var(--paper);letter-spacing:-0.005em}
+
+/* Google review CTA — sits in .foot-brand under the phone CTA. Modern, quiet,
+ * uses the multi-color Google "G" for instant platform recognition. */
+.foot-google-review{display:inline-flex;align-items:center;gap:14px;margin-top:10px;padding:12px 18px 12px 14px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.10);border-radius:100px;text-decoration:none;color:var(--paper);transition:background 0.25s,border-color 0.25s,transform 0.25s;align-self:flex-start}
+.foot-google-review:hover{background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.20);transform:translateY(-1px)}
+.foot-google-review .g-mark{display:inline-flex;width:28px;height:28px;border-radius:50%;background:#fff;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 2px 6px -2px rgba(0,0,0,0.30)}
+.foot-google-review .g-mark svg{width:16px;height:16px;display:block}
+.foot-google-text{display:flex;flex-direction:column;line-height:1.1;gap:2px}
+.foot-google-eb{font-family:var(--mono);font-size:9.5px;letter-spacing:0.20em;text-transform:uppercase;color:var(--brass);font-weight:600}
+.foot-google-main{font-family:var(--body);font-size:13.5px;font-weight:500;color:var(--paper);letter-spacing:-0.005em}
+.foot-google-arrow{font-family:var(--body);font-size:14px;color:var(--brass-l);transition:transform 0.25s var(--ease);margin-left:4px}
+.foot-google-review:hover .foot-google-arrow{transform:translateX(3px)}
 .foot-sub{padding-left:14px !important;font-size:12.5px !important;color:rgba(235,240,246,0.55) !important;position:relative}
 .foot-sub::before{content:'';position:absolute;left:0;top:50%;width:6px;height:1px;background:rgba(255,255,255,0.18);transform:translateY(-50%)}
 .foot-sub:hover{color:var(--brass-l) !important}
@@ -107,12 +119,4 @@ a:hover .cta-arrow,button:hover .cta-arrow{transform:translateX(4px)}
 
 
 /* === SOL CHECKER RESULT CTA === */
-.sol-result-cta{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:14px 22px;background:var(--ink);color:var(--paper);border-radius:100px;text-decoration:none;font-family:var(--display);font-size:14px;font-weight:600;letter-spacing:0.005em;text-transform:uppercase;transition:background 0.2s,transform 0.2s}
-.sol-result-cta:hover{background:#1a2942;transform:translateY(-1px)}
-
-.step5-call-btn{display:inline-flex;align-items:center;gap:14px;padding:14px 26px 14px 14px;background:var(--ink);color:var(--paper);border:1px solid rgba(201,166,107,0.45);font-family:var(--display);font-size:19px;font-weight:600;letter-spacing:-0.005em;text-decoration:none;border-radius:100px;transition:background 0.25s,transform 0.25s,box-shadow 0.3s,border-color 0.3s;box-shadow:0 8px 22px -8px rgba(15,29,51,0.35);font-variant-numeric:tabular-nums}
-.step5-call-btn:hover{background:#1a2942;border-color:rgba(201,166,107,0.85);transform:translateY(-2px);box-shadow:0 16px 32px -10px rgba(15,29,51,0.45),0 0 0 4px rgba(201,166,107,0.15)}
-.step5-call-icon{width:38px;height:38px;border-radius:50%;background:#c9a66b;color:var(--ink);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:background 0.25s,transform 0.4s var(--ease)}
-.step5-call-btn:hover .step5-call-icon{background:#d6b87f;transform:rotate(-12deg)}
-.step5-call-icon svg{width:18px;height:18px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.step5-call-num{display:inline-block;line-height:1}
+.sol-result-cta{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:14px 22px;background:

@@ -192,4 +192,7 @@
 /* Tighten hero height so the wordmark + phone pill + H1 fit above the fold
  * on a typical phone (812px viewport iPhone, 800px Android).
  */
-.hero{min-height:auto;padding:clamp(110px,13vh,140px) 0 clam
+.hero{min-height:auto;padding:clamp(110px,13vh,140px) 0 clamp(56px,7vh,80px)}
+@media (min-width:1024px){
+  .hero{min-height:88vh}
+}

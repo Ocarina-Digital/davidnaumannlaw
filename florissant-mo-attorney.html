@@ -316,7 +316,32 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
-<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/styles.css?v=20260523c">
+<style id="mobile-header-fix">
+/* Inline emergency rules — guarantee mobile header layout regardless of
+   external CSS cache state. Loads with every HTML file. */
+@media (max-width:1080px){
+  .header-inner{display:flex !important;flex-direction:row !important;align-items:center !important;justify-content:space-between !important;flex-wrap:nowrap !important}
+  .header-cta{display:flex !important;align-items:center !important;margin-left:auto !important;flex-wrap:nowrap !important;gap:8px !important}
+  .nav-search,.nav-social,.nav-maps,.nav-tel-mobile,.nav-toggle{display:inline-flex !important}
+  .nav-social{background:#1877F2 !important;border:1px solid #1877F2 !important;color:#fff !important;width:40px;height:40px;border-radius:50%;align-items:center;justify-content:center;text-decoration:none;flex-shrink:0;padding:0}
+  .nav-maps{background:transparent !important;border:1px solid rgba(15,29,51,0.16) !important;color:#2f8fc9 !important;width:40px;height:40px;border-radius:50%;align-items:center;justify-content:center;text-decoration:none;flex-shrink:0;padding:0}
+  .nav-social svg{width:17px;height:17px}
+  .nav-maps svg{width:17px;height:17px}
+}
+@media (max-width:480px){
+  .header-cta{gap:6px !important}
+  .nav-search,.nav-social,.nav-maps,.nav-tel-mobile,.nav-toggle{width:36px !important;height:36px !important}
+  .nav-search svg,.nav-social svg,.nav-maps svg{width:15px !important;height:15px !important}
+}
+@media (max-width:380px){
+  .header-cta{gap:5px !important}
+  .nav-search,.nav-social,.nav-maps,.nav-tel-mobile,.nav-toggle{width:34px !important;height:34px !important}
+}
+@media (max-width:340px){
+  .nav-social,.nav-maps{display:none !important}
+}
+</style>
 </head>
 <body>
 </div>

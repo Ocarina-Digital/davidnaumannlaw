@@ -10,8 +10,12 @@
 /* Reconstruct kicker as a single inline flex with all content */
 @media (max-width:780px){}
 
-/* Main masthead — floating paper bubble (rounded pill) */
-.header-inner{background:rgba(251,251,250,0.92);max-width:var(--max);margin:0 auto;padding:12px 14px 12px 22px;display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:clamp(18px,3vw,40px);border:1px solid rgba(15,29,51,0.08);border-radius:100px;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);box-shadow:0 1px 0 rgba(255,255,255,0.6) inset,0 10px 32px -14px rgba(15,29,51,0.14);transition:padding 0.4s var(--ease),background 0.4s var(--ease),box-shadow 0.4s var(--ease),border-color 0.4s var(--ease)}
+/* Main masthead — floating paper bubble (rounded pill). Flex layout so the
+ * three sections (brand · nav · cta) each get their natural width and the
+ * remaining space distributes around the centered nav. */
+.header-inner{background:rgba(251,251,250,0.92);max-width:var(--max);margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:clamp(24px,3vw,40px);border:1px solid rgba(15,29,51,0.08);border-radius:100px;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);box-shadow:0 1px 0 rgba(255,255,255,0.6) inset,0 10px 32px -14px rgba(15,29,51,0.14);transition:padding 0.4s var(--ease),background 0.4s var(--ease),box-shadow 0.4s var(--ease),border-color 0.4s var(--ease)}
+.brand,.header-cta{flex-shrink:0}
+.nav-primary{flex-shrink:1;min-width:0}
 .site-header.scrolled .header-inner{background:rgba(251,251,250,0.97);padding:10px 12px 10px 18px;box-shadow:0 1px 0 rgba(255,255,255,0.65) inset,0 14px 36px -16px rgba(15,29,51,0.20);border-color:rgba(15,29,51,0.14)}
 
 /* Brand on paper — navy text, brass tag */
@@ -32,15 +36,16 @@
 .brand-tag{font-family:var(--mono);font-size:9.5px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:var(--brass-d);line-height:1;display:block}
 /* Primary nav on paper — navy labels with vertical hairline between each link */
 .nav-primary{display:flex;align-items:center;justify-content:center;gap:0;position:relative;flex-wrap:nowrap;min-width:0}
-.nav-primary a{position:relative;padding:8px clamp(9px,1.05vw,16px);font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-2);text-decoration:none;transition:color 0.25s var(--ease);white-space:nowrap;line-height:1}
+.nav-primary a{position:relative;padding:9px clamp(8px,0.9vw,13px);font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:var(--ink-2);text-decoration:none;transition:color 0.25s var(--ease);white-space:nowrap;line-height:1;border-right:1px solid rgba(15,29,51,0.10)}
+.nav-primary a:last-child,.nav-primary a:last-of-type{border-right:0 !important}
 .nav-primary a:hover{color:var(--ink)}
 .nav-primary a.active{color:var(--ink)}
 .nav-primary a::after{content:"";position:absolute;left:50%;right:auto;bottom:-2px;width:0;height:1.5px;background:var(--brass);transform:translateX(-50%);transition:width 0.3s var(--ease),background 0.3s var(--ease);border-radius:1px}
 .nav-primary a:hover::after{width:18px}
 .nav-primary a.active::after{width:22px;background:var(--brass-d)}
 .nav-indicator{display:none}
-@media (min-width:1281px){.nav-primary a{padding:8px clamp(11px,1.25vw,18px);font-size:11px;letter-spacing:0.16em}}
-@media (max-width:1180px){.nav-primary a{padding:7px clamp(7px,0.85vw,12px);font-size:10px;letter-spacing:0.12em}}
+@media (min-width:1281px){.nav-primary a{padding:9px clamp(10px,1.05vw,15px);font-size:11px;letter-spacing:0.17em}}
+@media (max-width:1180px){.nav-primary a{padding:8px clamp(6px,0.75vw,10px);font-size:10px;letter-spacing:0.13em}}
 @media (max-width:760px){.nav-primary a{border-right:none}}
 
 /* Phone CTA — strong conversion focus: brass-icon + "FREE CONSULTATION" eyebrow + phone number */
@@ -55,7 +60,7 @@
 @media (max-width:1080px){.header-tel-eb{display:none}.header-tel-text{gap:0}}
 
 /* Default desktop spacing for the header CTA group (search button + phone pill) */
-.header-cta{display:flex;align-items:center;gap:14px}
+.header-cta{display:flex;align-items:center;gap:16px}
 
 /* Mobile toggle on paper */
 .nav-toggle{display:none;width:42px;height:42px;border:1px solid rgba(15,29,51,0.18);border-radius:50%;align-items:center;justify-content:center;background:transparent;color:var(--ink);transition:border-color 0.25s,color 0.25s,background 0.25s;flex-shrink:0}
@@ -72,9 +77,11 @@
   .nav-primary,.header-cta .cta-pill,.header-cta .header-tel{display:none}
   .nav-toggle,.nav-tel-mobile{display:inline-flex}
   .header-cta{display:flex;align-items:center;gap:10px}
-  .header-inner{grid-template-columns:auto 1fr auto;padding:12px var(--gutter);gap:14px}
+  /* Switch to flex with space-between at mobile so brand sits left and the
+   * right-side button cluster sits right. Grid auto-placement breaks once
+   * .nav-primary is display:none (cluster falls into the middle column). */
+  .header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px var(--gutter);gap:14px}
   .site-header.scrolled .header-inner{padding:10px var(--gutter)}
-  /* Hide the mid-width kicker labels for breathing room; keep Est. 1979 */
   }
 @media (max-width:680px){
   /* Kill the kicker strip entirely on small phones — wins real estate for content */
@@ -126,15 +133,17 @@
 .nav-social{display:inline-flex;width:42px;height:42px;border-radius:50%;border:1px solid #1877F2;background:#1877F2;color:#fff;align-items:center;justify-content:center;text-decoration:none;transition:background 0.25s var(--ease),border-color 0.25s var(--ease),transform 0.25s var(--ease),box-shadow 0.3s var(--ease);flex-shrink:0;padding:0}
 .nav-social:hover,.nav-social:focus-visible{background:#166FE5;border-color:#166FE5;transform:translateY(-1px);outline:none;box-shadow:0 8px 20px -6px rgba(24,119,242,0.45)}
 .nav-social svg{width:18px;height:18px;display:block;flex-shrink:0}
-@media (max-width:560px){.nav-social{width:40px;height:40px}.nav-social svg{width:17px;height:17px}}
-@media (max-width:430px){.nav-social{display:none}}
+@media (max-width:560px){.nav-social{width:38px;height:38px}.nav-social svg{width:16px;height:16px}}
+@media (max-width:380px){.nav-social{width:34px;height:34px}.nav-social svg{width:15px;height:15px}}
+@media (max-width:340px){.nav-social{display:none}}
 
 /* Maps — outlined chip with brass pin. Fills with brand ink on hover. */
 .nav-maps{display:inline-flex;width:42px;height:42px;border-radius:50%;border:1px solid rgba(15,29,51,0.14);background:transparent;color:var(--brass-d);align-items:center;justify-content:center;text-decoration:none;transition:background 0.25s var(--ease),border-color 0.25s var(--ease),color 0.25s var(--ease),transform 0.25s var(--ease);flex-shrink:0;padding:0}
 .nav-maps:hover,.nav-maps:focus-visible{background:var(--ink);border-color:var(--ink);color:#fff;transform:translateY(-1px);outline:none;box-shadow:0 6px 16px -6px rgba(15,29,51,0.25)}
 .nav-maps svg{width:17px;height:17px;display:block;flex-shrink:0}
-@media (max-width:560px){.nav-maps{width:40px;height:40px}.nav-maps svg{width:16px;height:16px}}
-@media (max-width:430px){.nav-maps{display:none}}
+@media (max-width:560px){.nav-maps{width:38px;height:38px}.nav-maps svg{width:15px;height:15px}}
+@media (max-width:380px){.nav-maps{width:34px;height:34px}.nav-maps svg{width:14px;height:14px}}
+@media (max-width:340px){.nav-maps{display:none}}
 
 /* ============================================================
    Mobile drawer — match the new warm dark masthead palette
@@ -198,4 +207,20 @@
 }
 
 /* === MOBILE MASTHEAD RIGHT-EDGE BREATHING ROOM ===
- * On phones, the hamburger button sits too close to the curved bubb
+ * On phones, the hamburger button sits too close to the curved bubble
+ * edge — the rounded pill terminates near the hamburger's right border,
+ * which reads as "the button is being clipped." Add extra right-side
+ * padding inside the bubble so all three right-side controls have a
+ * clear margin from the curve.
+ */
+@media (max-width:560px){
+  .header-inner{padding:9px 16px 9px 12px}
+  .site-header.scrolled .header-inner{padding:8px 16px 8px 12px}
+}
+@media (max-width:480px){
+  .header-inner{padding:9px 14px 9px 10px;gap:10px}
+  .site-header.scrolled .header-inner{padding:8px 14px 8px 10px}
+  .header-cta{gap:8px}
+}
+@media (max-width:380px){
+  .header-inner{padding:8px 13px 8px 9px}

@@ -6,6 +6,10 @@ img,svg,video{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none;transition:color 0.25s var(--ease)}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 ul,ol{list-style:none}
+.practice-bullets{list-style:disc;padding-left:24px;margin:8px 0 0;max-width:74ch}
+.practice-bullets li{font-size:17px;line-height:1.7;color:var(--ink-2);margin-bottom:14px;padding-left:6px}
+.practice-bullets li::marker{color:var(--brass-d)}
+.practice-bullets li strong{color:var(--ink);font-weight:600}
 ::selection{background:var(--brass);color:var(--ink)}
 .container{max-width:var(--max);margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter)}
 .container-n{max-width:var(--max-narrow);margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter)}
@@ -23,8 +27,4 @@ h5{font-weight:500;letter-spacing:-0.005em;line-height:1.3}
 .stamp,.brand-name,.brand-tag,.mob-nav a{font-family:var(--stamp);text-transform:uppercase}
 .serif-em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;letter-spacing:-0.022em;color:var(--brass);font-variation-settings:'opsz' 144,'SOFT' 50}
 .lead{font-family:var(--body);font-size:clamp(18px,1.3vw,22px);line-height:1.58;color:var(--muted);font-weight:400;max-width:60ch;letter-spacing:-0.005em}
-.dark .lead{color:rgba(235,240,246,0.82)}
-/* Animated text-link underline */
-.dark .tlink{color:var(--paper)}
-p{max-width:70ch}
-.scroll-prog{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--brass-l),var(--brass),var(--brass-d));z-index:9000;pointer-e
+.dark .lead{color:rgba(23

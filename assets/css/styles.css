@@ -15,12 +15,12 @@
   --brass:#5fb6ec;--brass-d:#2f8fc9;--brass-l:#a3d3f0;
   --gold:#c9a56b;
   /* Type — editorial premium */
-  --display:'Fraunces','Source Serif 4','Iowan Old Style',Georgia,'Times New Roman',serif;
+  --display:'Fraunces','Fraunces-fallback','Iowan Old Style',Georgia,'Times New Roman',serif;
   /* --stamp and --read now alias --display (Fraunces). Oswald + Crimson Pro removed. */
-  --stamp:'Fraunces','Iowan Old Style',Georgia,'Times New Roman',serif;
-  --serif:'Fraunces','Iowan Old Style',Georgia,'Times New Roman',serif;
-  --read:'Fraunces','Iowan Old Style',Georgia,'Times New Roman',serif;
-  --body:'Inter',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;
+  --stamp:'Fraunces','Fraunces-fallback','Iowan Old Style',Georgia,'Times New Roman',serif;
+  --serif:'Fraunces','Fraunces-fallback','Iowan Old Style',Georgia,'Times New Roman',serif;
+  --read:'Fraunces','Fraunces-fallback','Iowan Old Style',Georgia,'Times New Roman',serif;
+  --body:'Inter','Inter-fallback',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;
   --mono:'JetBrains Mono',SFMono-Regular,Menlo,Consolas,'Courier New',monospace;
   /* Layout */
   --gutter:clamp(20px,3.5vw,48px);--max:1440px;--max-narrow:1180px;
@@ -34,6 +34,11 @@
 }
 
 /* === 10-base.css === */
+/* Font-metric-matched fallbacks. Render the page in Georgia/Arial scaled to match
+   the exact metrics of Fraunces/Inter so when the web font swaps in there is
+   zero layout shift, no line-break change, no height change. */
+@font-face{font-family:'Fraunces-fallback';src:local('Georgia');size-adjust:110.46%;ascent-override:92.07%;descent-override:23.02%;line-gap-override:0%}
+@font-face{font-family:'Inter-fallback';src:local('Arial');size-adjust:107.40%;ascent-override:90.49%;descent-override:22.56%;line-gap-override:0%}
 *{box-sizing:border-box;margin:0;padding:0}
 *:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;font-size:16px;overflow-x:hidden;max-width:100vw;overflow-y:scroll;scrollbar-gutter:stable}
@@ -1611,4 +1616,8 @@ a.dnl-card-dark:hover{border-color:rgba(201,166,107,0.45);transform:translateY(-
  * .in for the natural fade-up transition. No animation override here — the
  * transition on .reveal handles the visual reveal smoothly.
  */
-.reveal{pointer-eve
+.reveal{pointer-events:auto}
+.reveal.in{animation:none}
+.gloss-related-list{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,24px);margin-top:32px}
+@media (max-width:880px){.gloss-related-list{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.gloss-related-list{grid-template-columns:1fr}}

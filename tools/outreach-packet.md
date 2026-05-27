@@ -11,7 +11,7 @@ Ready-to-submit content for five high-value directory / authority profiles. Firm
 - **Fax:** (314) 831-5809
 - **Email:** d_naumannlaw@msn.com
 - **Website:** https://www.davidnaumannlaw.com
-- **Founded:** 1979 — **47 years in practice as of 2026** (the about.html copy currently reads "forty-nine years"; we are using the more conservative 47-year figure for outside-the-site outreach where age claims will be scrutinized)
+- **Founded:** 1979 — **47 years in practice as of 2026** (the about.html copy currently reads "forty-six years"; we are using the more conservative 47-year figure for outside-the-site outreach where age claims will be scrutinized)
 - **Practice areas (8):** Personal Injury, Criminal Defense, DWI/DUI Defense, Workers' Compensation, Traffic, Expungement, License Restoration, Estate Planning
 - **Languages:** English, Spanish (David is fluent — consults conducted directly, *sin intermediarios*)
 - **Bar admission:** State of Missouri (per about.html "Bar Admissions" panel)
@@ -305,7 +305,7 @@ Many thanks for your consideration.
 ## Packet-level notes for David
 
 - **Fact you may want to verify before submission anywhere:** The exact admission year to the Missouri Bar. The website uses "1979" as the firm's founding year; admission would have been the same year or slightly earlier. The Bar card or the Bar's member-services portal has the authoritative date.
-- **Years-in-practice number:** This packet uses **47 years** (1979–2026) deliberately. The site copy in places still reads "forty-nine years" — when David has a moment, that should be reconciled across about.html, results.html, and the schema.org JSON-LD. For these outside-the-site submissions, 47 is the safer figure.
+- **Years-in-practice number:** This packet uses **47 years** (1979–2026) deliberately. The site copy in places still reads "forty-six years" — when David has a moment, that should be reconciled across about.html, results.html, and the schema.org JSON-LD. For these outside-the-site submissions, 47 is the safer figure.
 - **Education fields:** Several profiles (Avvo, Missouri Bar Association, SuperLawyers backup) request law school and undergraduate institution. These are not on the public site; David needs to provide them once.
 - **Peer endorsement list:** This is the single highest-leverage thing David can compile. Five to ten names, with emails. It unlocks both SuperLawyers and Martindale-Hubbell (a future packet target).
 - **The case-study worksheet** at `tools/case-study-template.md` doubles as the source material for the SuperLawyers case-results question. Fill that out first; the rest of the packet flows from it.

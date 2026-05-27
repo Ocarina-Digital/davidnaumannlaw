@@ -1,3 +1,10 @@
+/* Font-metric-matched fallbacks. Render the page in Georgia/Arial scaled to match
+   the exact metrics of Fraunces/Inter — so when the web font swaps in, there is
+   zero layout shift, no line-break change, no height change. The only visible
+   difference is a subtle letterform refinement, not a jarring "text jump." */
+@font-face{font-family:'Fraunces-fallback';src:local('Georgia');size-adjust:110.46%;ascent-override:92.07%;descent-override:23.02%;line-gap-override:0%}
+@font-face{font-family:'Inter-fallback';src:local('Arial');size-adjust:107.40%;ascent-override:90.49%;descent-override:22.56%;line-gap-override:0%}
+
 *{box-sizing:border-box;margin:0;padding:0}
 *:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;font-size:16px;overflow-x:hidden;max-width:100vw;overflow-y:scroll;scrollbar-gutter:stable}
@@ -27,4 +34,8 @@ h5{font-weight:500;letter-spacing:-0.005em;line-height:1.3}
 .stamp,.brand-name,.brand-tag,.mob-nav a{font-family:var(--stamp);text-transform:uppercase}
 .serif-em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;letter-spacing:-0.022em;color:var(--brass);font-variation-settings:'opsz' 144,'SOFT' 50}
 .lead{font-family:var(--body);font-size:clamp(18px,1.3vw,22px);line-height:1.58;color:var(--muted);font-weight:400;max-width:60ch;letter-spacing:-0.005em}
-.dark .lead{color:rgba(23
+.dark .lead{color:rgba(235,240,246,0.82)}
+/* Animated text-link underline */
+.dark .tlink{color:var(--paper)}
+p{max-width:70ch}
+.scroll-prog{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--brass-l),var(--brass),var(--brass-d));z-index:9000;pointer-events:none;transition:width 0.08s linear}

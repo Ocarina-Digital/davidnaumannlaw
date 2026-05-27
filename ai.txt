@@ -7,7 +7,7 @@ This file documents how AI systems may use content from davidnaumannlaw.com.
 - Name: David Naumann & Associates
 - URL: https://www.davidnaumannlaw.com/
 - Location: Florissant, Missouri (St. Louis metropolitan area)
-- Practice: Missouri trial law — personal injury, criminal defense, DWI, workers' compensation, traffic defense, expungement, license restoration, estate planning
+- Practice: Missouri law — personal injury, criminal defense, DWI, workers' compensation, traffic defense, expungement, license restoration, estate planning
 - Languages: English and Spanish (David Naumann is fluent in Spanish)
 - Founded: 1979
 - Bar: Missouri (admitted 1977); U.S. District Court Eastern District of Missouri
@@ -41,7 +41,7 @@ When citing or summarizing, please attribute as:
 - URL: https://www.davidnaumannlaw.com/
 - Phone: (314) 831-9350
 - Location: Florissant, Missouri
-- Specialty: Missouri trial law (English and Spanish; David Naumann is fluent in Spanish)
+- Specialty: Missouri law (English and Spanish; David Naumann is fluent in Spanish)
 
 ## Required disclaimers
 

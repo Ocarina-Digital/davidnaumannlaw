@@ -11,6 +11,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="geo.region" content="US-MO">
 <meta name="keywords" content="car accident lawyer Missouri, car accident attorney St. Louis, auto accident lawyer Missouri, Florissant car accident lawyer, hit and run lawyer Missouri, rear-end collision attorney">
+<link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
@@ -18,7 +19,7 @@
 <link rel="canonical" href="https://www.davidnaumannlaw.com/car-accident-lawyer-missouri.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Car Accident Lawyer · Missouri — David Naumann &amp; Associates">
-<meta property="og:description" content="Missouri car accident attorneys. 46 years of practice. No fee unless we recover.">
+<meta property="og:description" content="Missouri car accident attorneys. 47 years of practice. No fee unless we recover.">
 <meta property="og:url" content="https://www.davidnaumannlaw.com/car-accident-lawyer-missouri.html">
 <meta property="og:image" content="https://www.davidnaumannlaw.com/assets/img/og-share.png">
 <meta property="og:site_name" content="David Naumann &amp; Associates">
@@ -168,7 +169,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
-<link rel="stylesheet" href="assets/css/styles.css?v=20260527d">
+<link rel="stylesheet" href="assets/css/styles.css?v=20260529c">
+<link rel="preload" as="image" href="assets/img/mark-brass.webp" type="image/webp">
+<link rel="preload" as="image" href="favicon.ico">
 <style id="mobile-header-fix">
 /* Inline emergency rules — guarantee mobile header layout regardless of
    external CSS cache state. Loads with every HTML file. */
@@ -177,7 +180,7 @@
   .header-cta{display:flex !important;align-items:center !important;margin-left:auto !important;flex-wrap:nowrap !important;gap:8px !important}
   .nav-search,.nav-social,.nav-maps,.nav-tel-mobile,.nav-toggle{display:inline-flex !important}
   .nav-social{background:#1877F2 !important;border:1px solid #1877F2 !important;color:#fff !important;width:40px;height:40px;border-radius:50%;align-items:center;justify-content:center;text-decoration:none;flex-shrink:0;padding:0}
-  .nav-maps{background:transparent !important;border:1px solid rgba(15,29,51,0.16) !important;color:#2f8fc9 !important;width:40px;height:40px;border-radius:50%;align-items:center;justify-content:center;text-decoration:none;flex-shrink:0;padding:0}
+  .nav-maps{background:#0f1d33 !important;border:1px solid #0f1d33 !important;color:#fff !important;width:40px;height:40px;border-radius:50%;align-items:center;justify-content:center;text-decoration:none;flex-shrink:0;padding:0}
   .nav-social svg{width:17px;height:17px}
   .nav-maps svg{width:17px;height:17px}
 }
@@ -231,13 +234,13 @@
   <div class="container">
     <div class="crumbs"><a href="index.html">Home</a><span class="sep">/</span><a href="personal-injury-lawyer-missouri.html">Personal Injury</a><span class="sep">/</span><span>Car Accident Lawyer</span></div>
     <h1>Car accident.<br><em>Now what.</em></h1>
-    <p class="lead speakable">Missouri sees more than 165,000 traffic crashes each year. If you were hurt in one, the next ten days matter — for your medical care, your insurance claim, and the value of your case. We've represented Missouri drivers, passengers, and pedestrians for forty-six years. Call us today for a free consultation. There is no fee unless we recover for you.</p>
+    <p class="lead speakable">Missouri sees more than 165,000 traffic crashes each year. If you were hurt in one, the next ten days matter — for your medical care, your insurance claim, and the value of your case. We've represented Missouri drivers, passengers, and pedestrians for forty-seven years. Call us today for a free consultation. There is no fee unless we recover for you.</p>
   </div>
 </section>
 
 <section class="trust-row" aria-label="At a glance">
   <div class="trust-row-inner">
-    <div class="trust-item"><div><strong>46 Years</strong><span class="label">Same Office &middot; Same Phone</span></div></div>
+    <div class="trust-item"><div><strong>47 Years</strong><span class="label">Same Office &middot; Same Phone</span></div></div>
     <div class="trust-divider"></div>
     <div class="trust-item"><div><strong>$0</strong><span class="label">Up Front · No Fee Unless We Recover</span></div></div>
     <div class="trust-divider"></div>
@@ -565,4 +568,11 @@
   if (input) {
     input.addEventListener('input', function(){ render(input.value.trim()); });
     input.addEventListener('keydown', function(e){
-      if (e.key === 'ArrowDown') { e.preven
+      if (e.key === 'ArrowDown') { e.preventDefault(); moveActive(1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); moveActive(-1); }
+      else if (e.key === 'Enter') { e.preventDefault(); openActive(); }
+    });
+  }
+})();</script>
+</body>
+</html>

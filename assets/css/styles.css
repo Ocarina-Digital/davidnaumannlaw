@@ -830,8 +830,8 @@ a.dnl-card-dark:hover{border-color:rgba(201,166,107,0.45);transform:translateY(-
 @media (max-width:340px){.nav-social{display:none}}
 
 /* Maps — outlined chip with brass pin. Fills with brand ink on hover. */
-.nav-maps{display:inline-flex;width:42px;height:42px;border-radius:50%;border:1px solid rgba(15,29,51,0.14);background:transparent;color:var(--brass-d);align-items:center;justify-content:center;text-decoration:none;transition:background 0.25s var(--ease),border-color 0.25s var(--ease),color 0.25s var(--ease),transform 0.25s var(--ease);flex-shrink:0;padding:0}
-.nav-maps:hover,.nav-maps:focus-visible{background:var(--ink);border-color:var(--ink);color:#fff;transform:translateY(-1px);outline:none;box-shadow:0 6px 16px -6px rgba(15,29,51,0.25)}
+.nav-maps{display:inline-flex;width:42px;height:42px;border-radius:50%;border:1px solid var(--ink);background:var(--ink);color:#fff;align-items:center;justify-content:center;text-decoration:none;transition:background 0.25s var(--ease),border-color 0.25s var(--ease),color 0.25s var(--ease),transform 0.25s var(--ease);flex-shrink:0;padding:0}
+.nav-maps:hover,.nav-maps:focus-visible{background:#fff;border-color:var(--ink);color:var(--ink);transform:translateY(-1px);outline:none;box-shadow:0 6px 16px -6px rgba(15,29,51,0.25)}
 .nav-maps svg{width:17px;height:17px;display:block;flex-shrink:0}
 @media (max-width:560px){.nav-maps{width:38px;height:38px}.nav-maps svg{width:15px;height:15px}}
 @media (max-width:380px){.nav-maps{width:34px;height:34px}.nav-maps svg{width:14px;height:14px}}
@@ -1000,7 +1000,7 @@ a.dnl-card-dark:hover{border-color:rgba(201,166,107,0.45);transform:translateY(-
 .qr-desc{font-family:var(--body);font-size:13.5px;line-height:1.45;color:var(--muted);font-weight:400;letter-spacing:0}
 .qr-arrow{font-family:var(--display);font-size:22px;color:var(--muted-l);transition:color 0.3s,transform 0.3s var(--ease);flex-shrink:0}
 .qr-foot{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:32px;flex-wrap:wrap}
-.qr-foot-text{font-family:var(--body);font-size:14px;color:var(--muted);max-width:60ch;line-height:1.55;font-weight:400}
+.qr-foot-text{font-family:var(--body);font-size:17px;color:var(--ink-2);max-width:62ch;line-height:1.55;font-weight:500}
 .qr-foot-link{font-family:var(--mono);font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:var(--brass-d);font-weight:500;display:inline-flex;align-items:center;gap:8px;transition:gap 0.3s var(--ease),color 0.2s;white-space:nowrap}
 .qr-foot-link:hover{gap:12px;color:var(--ink)}
 .qr-urgent{display:flex;align-items:center;gap:clamp(16px,2vw,28px);padding:clamp(20px,2vw,28px) clamp(24px,3vw,36px);background:var(--ink);color:var(--paper);border-radius:12px;flex-wrap:wrap}
@@ -1621,3 +1621,4 @@ a.dnl-card-dark:hover{border-color:rgba(201,166,107,0.45);transform:translateY(-
 .gloss-related-list{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,24px);margin-top:32px}
 @media (max-width:880px){.gloss-related-list{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.gloss-related-list{grid-template-columns:1fr}}
+                    

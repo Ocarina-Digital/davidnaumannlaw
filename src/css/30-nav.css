@@ -138,8 +138,8 @@
 @media (max-width:340px){.nav-social{display:none}}
 
 /* Maps — outlined chip with brass pin. Fills with brand ink on hover. */
-.nav-maps{display:inline-flex;width:42px;height:42px;border-radius:50%;border:1px solid rgba(15,29,51,0.14);background:transparent;color:var(--brass-d);align-items:center;justify-content:center;text-decoration:none;transition:background 0.25s var(--ease),border-color 0.25s var(--ease),color 0.25s var(--ease),transform 0.25s var(--ease);flex-shrink:0;padding:0}
-.nav-maps:hover,.nav-maps:focus-visible{background:var(--ink);border-color:var(--ink);color:#fff;transform:translateY(-1px);outline:none;box-shadow:0 6px 16px -6px rgba(15,29,51,0.25)}
+.nav-maps{display:inline-flex;width:42px;height:42px;border-radius:50%;border:1px solid var(--ink);background:var(--ink);color:#fff;align-items:center;justify-content:center;text-decoration:none;transition:background 0.25s var(--ease),border-color 0.25s var(--ease),color 0.25s var(--ease),transform 0.25s var(--ease);flex-shrink:0;padding:0}
+.nav-maps:hover,.nav-maps:focus-visible{background:#fff;border-color:var(--ink);color:var(--ink);transform:translateY(-1px);outline:none;box-shadow:0 6px 16px -6px rgba(15,29,51,0.25)}
 .nav-maps svg{width:17px;height:17px;display:block;flex-shrink:0}
 @media (max-width:560px){.nav-maps{width:38px;height:38px}.nav-maps svg{width:15px;height:15px}}
 @media (max-width:380px){.nav-maps{width:34px;height:34px}.nav-maps svg{width:14px;height:14px}}
@@ -234,3 +234,4 @@
   .header-cta{gap:5px}
   .nav-toggle,.nav-tel-mobile{width:38px;height:38px}
 }
+                    

@@ -85,9 +85,7 @@ User-agent: YouBot
 Allow: /
 
 # Sitemaps
+Sitemap: https://www.davidnaumannlaw.com/sitemap_index.xml
 Sitemap: https://www.davidnaumannlaw.com/sitemap.xml
-Sitemap: https://www.davidnaumannlaw.com/sitemap.html
-
-# Structured guides for AI assistants
-# https://www.davidnaumannlaw.com/llms.txt
-# https://www.davidnaumannlaw.com/ai.txt
+Sitemap: https://www.davidnaumannlaw.com/sitemap-pages.xml
+Sitemap: https://www.davidnaumannlaw.com/sitemap-practice.x

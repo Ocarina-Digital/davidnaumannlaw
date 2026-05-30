@@ -229,7 +229,7 @@ Once DNS is pointing at the host:
 None of these block shipping, but they're the gap between where the site is now (top-quartile small-firm) and top-decile:
 
 1. **Real photography of David** (one shoot, ~$500–$800 from a local photographer). Headshot, at-desk, outside the office, outside the Clayton courthouse. Single biggest UX move you can make after launch.
-2. **A 60–90 second intro video** — phone camera, lapel mic, single take in the office. "Hi, I'm David Naumann. I've been practicing in Florissant for 46 years. Call (314) 831-9350. First call is free." Upload to YouTube unlisted, embed on the homepage hero.
+2. **A 60–90 second intro video** — phone camera, lapel mic, single take in the office. "Hi, I'm David Naumann. I've been practicing in Florissant for 47 years. Call (314) 831-9350. First call is free." Upload to YouTube unlisted, embed on the homepage hero.
 3. **Live Google Reviews integration** replacing the hardcoded excerpts on results.html — Featurable.com offers a free widget; the paid tier (~$10/mo) styles cleaner.
 4. **Call-tracking number** via CallRail (~$45/mo). Forwards to (314) 831-9350. Tells you which page drove each call so you can see which content is actually converting.
 5. **Analytics — currently NONE installed.** Without this, you're flying blind on what the site is doing. Plausible or Fathom (~$9/mo, privacy-respecting) or Google Analytics 4 (free) both work. Pick one before traffic starts arriving.

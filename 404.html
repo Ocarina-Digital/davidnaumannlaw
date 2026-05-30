@@ -72,6 +72,26 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://www.davidnaumannlaw.com/"},
+    {"@type":"ListItem","position":2,"name":"Page Not Found"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".page-hero h1", ".page-hero .lead", "main section:first-of-type p:first-of-type"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Page Not Found",
   "description": "The requested page could not be found.",

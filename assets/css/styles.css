@@ -96,6 +96,9 @@ p{max-width:70ch}
 .page-hero h1{font-family:var(--display);font-size:clamp(52px,8vw,124px);font-weight:400;line-height:0.96;letter-spacing:-0.034em;margin-bottom:32px;font-variation-settings:'opsz' 144,'SOFT' 30}
 .page-hero h1 em,.page-hero h1 .serif-em{font-style:italic;font-weight:300;color:var(--brass);letter-spacing:-0.038em}
 .page-hero h1 em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;letter-spacing:-0.04em;color:var(--brass);font-size:1.04em}
+.page-hero h1.hero-keyword{font-family:var(--sans);font-size:clamp(14px,1.1vw,16px);font-weight:600;line-height:1.2;letter-spacing:0.16em;text-transform:uppercase;color:var(--brass);margin:8px 0 18px;font-variation-settings:normal}
+.page-hero .hero-tagline{font-family:var(--display);font-size:clamp(52px,8vw,124px);font-weight:400;line-height:0.96;letter-spacing:-0.034em;margin:0 0 32px;color:var(--paper);font-variation-settings:'opsz' 144,'SOFT' 30}
+.page-hero .hero-tagline em,.page-hero .hero-tagline .serif-em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;letter-spacing:-0.04em;color:var(--brass);font-size:1.04em}
 .page-hero .lead{color:rgba(235,240,246,0.78);font-size:clamp(17px,1.4vw,22px);max-width:56ch}
 .section{padding:clamp(48px,5.5vw,80px) 0;position:relative}
 .section.dark{background:var(--ink);color:var(--paper)}
@@ -1610,15 +1613,4 @@ a.dnl-card-dark:hover{border-color:rgba(201,166,107,0.45);transform:translateY(-
 
 /* Fallback for .reveal — if main.js fails or IntersectionObserver never fires,
    the elements still appear after 500ms so users can read and click content.
-   pointer-events:auto is forced so clicks land even during the fade-in window. */
-/* Keep .reveal elements clickable even at opacity:0 (defense against any
- * pointer-events misalignment); rely on main.js's IntersectionObserver to add
- * .in for the natural fade-up transition. No animation override here — the
- * transition on .reveal handles the visual reveal smoothly.
- */
-.reveal{pointer-events:auto}
-.reveal.in{animation:none}
-.gloss-related-list{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,24px);margin-top:32px}
-@media (max-width:880px){.gloss-related-list{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:520px){.gloss-related-list{grid-template-columns:1fr}}
-                    
+   pointer-events:auto is forced so clicks lan

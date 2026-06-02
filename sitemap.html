@@ -56,8 +56,8 @@
 <link rel="canonical" href="https://www.davidnaumannlaw.com/sitemap.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/css/styles.css?v=20260529c">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css?v=20260602a">
 <link rel="preload" as="image" href="assets/img/mark-brass.webp" type="image/webp">
 <link rel="preload" as="image" href="favicon.ico">
 <style id="mobile-header-fix">
@@ -398,12 +398,13 @@
 <div class="sitemap-section">
   <div class="sitemap-h-row">
     <h2 class="sitemap-h">Tools &amp; Resources</h2>
-    <span class="sitemap-count">2 resources</span>
+    <span class="sitemap-count">3 resources</span>
   </div>
   <div class="sitemap-grid">
     <div class="sitemap-col"><h3>Interactive Tools &amp; Guides</h3><ul>
             <li><a href="missouri-statute-of-limitations-checker.html">Missouri Statute of Limitations Checker</a> <span class="sitemap-file-desc">&mdash; Interactive tool to estimate your filing deadline.</span></li>
             <li><a href="missouri-case-net.html">Missouri Case.net Guide</a> <span class="sitemap-file-desc">&mdash; How to search Missouri court records on the free OSCA database.</span></li>
+            <li><a href="website-design.html">Who Built This Site?</a> <span class="sitemap-file-desc">&mdash; Like this site? Meet Ocarina, the studio that built it.</span></li>
     </ul></div>
     <div class="sitemap-col"><h3>About These Resources</h3>
       <p style="font-size:14px;color:var(--muted);line-height:1.6;margin:0;">Tools and guides are informational only &mdash; not a substitute for legal advice. For your specific case, call <a href="tel:+13148319350" style="color:var(--brass-d)">(314) 831-9350</a>.</p>
@@ -694,6 +695,7 @@
         <li><a href="missouri-statute-of-limitations-checker.html">SOL Checker</a></li>
         <li><a href="locations.html">All Locations</a></li>
         <li><a href="missouri-case-net.html">Missouri Case.net</a></li>
+        <li><a href="website-design.html">Who Built This Site?</a></li>
       </ul></div>
       <address class="foot-contact">
         <h5>Contact</h5>
@@ -727,6 +729,7 @@
           <a href="sitemap.html">Sitemap</a>
         </nav>
       </div>
+      <a href="https://ocarina.digital/" target="_blank" rel="noopener" class="foot-built-by" style="display:flex;align-items:center;justify-content:center;gap:9px;margin-top:26px;font-family:'Space Grotesk',var(--body);font-size:15px;font-weight:500;letter-spacing:-0.01em;color:var(--muted-l);text-decoration:none;"><span>Built by</span><span class="foot-gem" aria-hidden="true"></span><span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-feature-settings:'cv01','ss01','ss02';font-size:18px;letter-spacing:-0.04em;color:#f7f9ff;">ocarina</span></a>
     </div>
   </div>
 </footer>
@@ -877,10 +880,4 @@
     input.addEventListener('input', function(){ render(input.value.trim()); });
     input.addEventListener('keydown', function(e){
       if (e.key === 'ArrowDown') { e.preventDefault(); moveActive(1); }
-      else if (e.key === 'ArrowUp') { e.preventDefault(); moveActive(-1); }
-      else if (e.key === 'Enter') { e.preventDefault(); openActive(); }
-    });
-  }
-})();</script>
-</body>
-</html>
+      else if (e.k

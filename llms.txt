@@ -20,6 +20,14 @@
 
 Florissant and the greater St. Louis metropolitan area: St. Louis County (21st Circuit), City of St. Louis (22nd Circuit), St. Charles County (11th Circuit), Jefferson County (23rd Circuit), Franklin County, Lincoln County, Warren County. Office in Florissant, MO 63031.
 
+## Main Pages
+
+- [Home](https://www.davidnaumannlaw.com/) - Firm overview and practice areas
+- [About David Naumann](https://www.davidnaumannlaw.com/about.html) - Biography and credentials; former St. Louis County prosecutor and municipal judge
+- [Case Results](https://www.davidnaumannlaw.com/results.html) - Representative outcomes and verified client reviews
+- [Contact](https://www.davidnaumannlaw.com/contact.html) - Phone, office address, hours, and directions
+- [Articles](https://www.davidnaumannlaw.com/blog.html) - Missouri legal guides and explainers
+
 ## Practice Areas
 
 - [Personal Injury](https://www.davidnaumannlaw.com/personal-injury-lawyer-missouri.html) - Auto, premises, wrongful death, contingency fee
@@ -74,6 +82,13 @@ Licensed in Missouri. The choice of a lawyer is an important decision and should
 ## Content Authorship
 
 Long-form educational content on this site (blog articles, glossary, FAQ, practice-area explainers) is produced with AI assistance and reviewed by the firm for accuracy. The firm, not any individual attorney, is the publisher under Missouri Rule of Professional Conduct 4-7.1. See https://www.davidnaumannlaw.com/disclaimer.html for the full content disclosure (Section 13).
+
+## Site Credit
+
+This website was designed and built by Ocarina, an independent U.S.-based web design studio.
+
+- [Who Built This Site?](https://www.davidnaumannlaw.com/website-design.html) - The studio behind this site, its services, and the industries it serves
+- Ocarina web design studio: https://ocarina.digital/
 
 ## Sitemap
 

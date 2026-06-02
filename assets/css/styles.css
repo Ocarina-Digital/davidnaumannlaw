@@ -1614,3 +1614,9 @@ a.dnl-card-dark:hover{border-color:rgba(201,166,107,0.45);transform:translateY(-
 /* Fallback for .reveal — if main.js fails or IntersectionObserver never fires,
    the elements still appear after 500ms so users can read and click content.
    pointer-events:auto is forced so clicks lan
+/* Ocarina footer logo gem */
+@keyframes ocarinaGemSpin{to{transform:rotate(360deg)}}
+.foot-built-by .foot-gem{display:inline-block;width:18px;height:18px;border-radius:6px;background:conic-gradient(from 0deg,#7afcff,#ff7ad9,#a78bfa,#9dff7a,#ffd56b,#7afcff);box-shadow:0 0 14px rgba(167,139,250,0.5);animation:ocarinaGemSpin 6s linear infinite}
+@media (prefers-reduced-motion:reduce){.foot-built-by .foot-gem{animation:none}}
+.oc-gem{display:inline-block;border-radius:6px;background:conic-gradient(from 0deg,#7afcff,#ff7ad9,#a78bfa,#9dff7a,#ffd56b,#7afcff);box-shadow:0 0 14px rgba(167,139,250,0.45);animation:ocarinaGemSpin 6s linear infinite;flex-shrink:0}
+@media (prefers-reduced-motion:reduce){.oc-gem{animation:none}}
